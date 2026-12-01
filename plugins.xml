@@ -12753,7 +12753,7 @@ the registration of DOIs with mEDRA.</p>]]></description>
 			<institution>Letimio</institution>
 			<email>support@letimio.net</email>
 		</maintainer>
-		<release date="2026-11-04" version="1.0.0.6" md5="1921aa057d8db7af2ab3198ad5b2475e">
+		<release date="2026-11-04" version="1.0.0.6" md5="d56141842ac22ea3ab800a8b5611b222">
 			<package>https://github.com/compilatio/Letimio-OJS-Plugin/releases/download/V1.0.0.6/letimio-1.0.0.6.tar.gz</package>
 			<compatibility application="ojs2">
 				<version>~3.5.0.0</version>
