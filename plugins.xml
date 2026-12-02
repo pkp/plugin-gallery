@@ -11215,6 +11215,44 @@ the registration of DOIs with mEDRA.</p>]]></description>
 			<description locale="pt_BR">Corrige nome do campo das perguntas no formulário.</description>
 		</release>
 	</plugin>
+	<plugin category="generic" product="customMetadata">
+		<name locale="en">Custom Metadata</name>
+		<name locale="en_US">Custom Metadata</name>
+		<name locale="pt_BR">Metadados personalizados</name>
+		<homepage>https://github.com/OJSBR/customMetadata</homepage>
+		<summary locale="en">Configurable extra metadata fields on the publication Metadata tab, each one editable by the authors too or by the editors only.</summary>
+		<summary locale="en_US">Configurable extra metadata fields on the publication Metadata tab, each one editable by the authors too or by the editors only.</summary>
+		<summary locale="pt_BR">Campos extras de metadados, configuráveis, na aba Metadados da publicação, cada um editável também pelos autores ou só pelos editores.</summary>
+		<description locale="en"><![CDATA[<p>Journals and presses often need a few fields OJS and OMP do not have, such as a print ISBN, a collection or a funding note. This plugin lets each journal or press declare them, one per line (key, label, text or textarea, multilingual or not, who edits), and adds them to the publication schema and to the Metadata tab. The values are saved with the publication, copied to its new versions, returned by the API and read in the theme with <code>$publication-&gt;getData('key')</code>.</p><p>A field can be kept for the editors: the authors see it read-only, the submission wizard leaves it out for them, and the API refuses their changes. A line with a value the plugin does not know is refused when the settings are saved. Only core hooks are used (Schema::get::publication, Form::config::before, Publication::validate); no core template is replaced and no table is added.</p>]]></description>
+		<description locale="en_US"><![CDATA[<p>Journals and presses often need a few fields OJS and OMP do not have, such as a print ISBN, a collection or a funding note. This plugin lets each journal or press declare them, one per line (key, label, text or textarea, multilingual or not, who edits), and adds them to the publication schema and to the Metadata tab. The values are saved with the publication, copied to its new versions, returned by the API and read in the theme with <code>$publication-&gt;getData('key')</code>.</p><p>A field can be kept for the editors: the authors see it read-only, the submission wizard leaves it out for them, and the API refuses their changes. A line with a value the plugin does not know is refused when the settings are saved. Only core hooks are used (Schema::get::publication, Form::config::before, Publication::validate); no core template is replaced and no table is added.</p>]]></description>
+		<description locale="pt_BR"><![CDATA[<p>Revistas e editoras costumam precisar de alguns campos que o OJS e o OMP não têm, como um ISBN impresso, uma coleção ou uma nota de financiamento. Este plugin permite que cada revista ou editora os declare, um por linha (chave, rótulo, text ou textarea, multilíngue ou não, quem edita), e os acrescenta ao schema da publicação e à aba Metadados. Os valores são gravados com a publicação, copiados para as versões novas, devolvidos pela API e lidos no tema com <code>$publication-&gt;getData('chave')</code>.</p><p>Um campo pode ficar reservado aos editores: os autores o veem somente para leitura, o assistente de submissão o deixa de fora para eles e a API recusa suas alterações. Uma linha com um valor que o plugin não conhece é recusada ao salvar as configurações. Só são usados hooks do núcleo (Schema::get::publication, Form::config::before, Publication::validate); nenhum template do núcleo é substituído e nenhuma tabela é criada.</p>]]></description>
+		<maintainer>
+			<name>OJSBR</name>
+			<institution>STNT Tecnologia da Informação LTDA</institution>
+			<email>support@ojsbr.com</email>
+		</maintainer>
+		<release date="2026-12-01" version="5.0.1.0" md5="cbc483de422a4e679edfa54f5e9254e6">
+			<package>https://github.com/OJSBR/customMetadata/releases/download/5.0.1.0/customMetadata-5.0.1.0.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>~3.5.0.0</version>
+			</compatibility>
+			<compatibility application="omp">
+				<version>~3.5.0.0</version>
+			</compatibility>
+			<certification type="reviewed"/>
+			<description locale="en">OJS and OMP 3.5 release.</description>
+			<description locale="en_US">OJS and OMP 3.5 release.</description>
+		</release>
+		<release date="2026-11-26" version="4.0.0.0" md5="2bb316cd38f38fe26fc61665515cd176">
+			<package>https://github.com/OJSBR/customMetadata/releases/download/4.0.0.0/customMetadata-4.0.0.0.tar.gz</package>
+			<compatibility application="omp">
+				<version>~3.4.0.0</version>
+			</compatibility>
+			<certification type="reviewed"/>
+			<description locale="en">OMP 3.4 release.</description>
+			<description locale="en_US">OMP 3.4 release.</description>
+		</release>
+	</plugin>
 	<plugin category="generic" product="deiaSurvey">
 		<name locale="en">DEIA Survey</name>
 		<name locale="en_US">DEIA Survey</name>
