@@ -13231,8 +13231,8 @@ the registration of DOIs with mEDRA.</p>]]></description>
 			<institution>STNT Tecnologia da Informação LTDA</institution>
 			<email>support@ojsbr.com</email>
 		</maintainer>
-		<release date="2026-09-15" version="1.0.2.0" md5="56ce189a6cddc92c677e8dc41f724994">
-			<package>https://github.com/OJSBR/audioPlayer/releases/download/1.0.2.0-omp3.5/audioPlayer-1.0.2.0-omp3.5.tar.gz</package>
+		<release date="2026-11-26" version="5.0.0.0" md5="8b63b146c1081f93c9fde0a741e66150">
+			<package>https://github.com/OJSBR/audioPlayer/releases/download/5.0.0.0/audioPlayer-5.0.0.0.tar.gz</package>
 			<compatibility application="omp">
 				<version>~3.5.0.0</version>
 			</compatibility>
