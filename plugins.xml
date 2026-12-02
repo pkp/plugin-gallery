@@ -13231,8 +13231,8 @@ the registration of DOIs with mEDRA.</p>]]></description>
 			<institution>STNT Tecnologia da Informação LTDA</institution>
 			<email>support@ojsbr.com</email>
 		</maintainer>
-		<release date="2026-09-15" version="1.2.1.0" md5="ad4b3cadc4ff4c31e50ab36eae42b343">
-			<package>https://github.com/OJSBR/epubJsViewer/releases/download/1.2.1.0/epubJsViewer-1.2.1.0.tar.gz</package>
+		<release date="2026-11-26" version="5.0.0.0" md5="49f207f8f5d7ed0e2a635700c6d8bfa3">
+			<package>https://github.com/OJSBR/epubJsViewer/releases/download/5.0.0.0/epubJsViewer-5.0.0.0.tar.gz</package>
 			<compatibility application="ojs2">
 				<version>~3.5.0.0</version>
 			</compatibility>
