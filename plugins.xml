@@ -12450,6 +12450,27 @@ the registration of DOIs with mEDRA.</p>]]></description>
 			<description locale="pt_BR">Ajustes no envio de dados: preserva caracteres especiais no XML e envia a planilha no formato CSV.</description>
 			<description locale="es_ES">Ajustes en el envío de datos: preserva caracteres especiales en el XML y envía la hoja de cálculo en formato CSV.</description>
 		</release>
+		<release date="2026-07-08" version="1.5.5.7" md5="cca47b261a4b203d8be1c152fb37be58">
+			<package>https://github.com/lepidus/carinianaPreservation/releases/download/v1.5.5.7/carinianaPreservation.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>3.3.0.0</version>
+				<version>3.3.0.1</version>
+				<version>3.3.0.2</version>
+				<version>3.3.0.3</version>
+				<version>3.3.0.4</version>
+				<version>3.3.0.5</version>
+				<version>3.3.0.6</version>
+				<version>3.3.0.7</version>
+				<version>3.3.0.8</version>
+				<version>3.3.0.9</version>
+				<version>3.3.0.10</version>
+				<version>~3.3.0.0</version>
+			</compatibility>
+			<certification type="reviewed"/>
+			<description locale="en_US">Improves security by protecting sensitive actions, validating attachment types and the CC email address, and handling attachments and temporary files more securely.</description>
+			<description locale="pt_BR">Reforça a segurança de ações sensíveis, valida os tipos de anexo e o endereço de e-mail em cópia e melhora o tratamento de anexos e arquivos temporários.</description>
+			<description locale="es_ES">Refuerza la seguridad de las acciones sensibles, valida los tipos de archivo adjunto y la dirección de correo en copia, y mejora el manejo de archivos adjuntos y temporales.</description>
+		</release>
 		<release date="2025-10-02" version="2.0.0.1" md5="986facb57949ac995639ff3187652ebf">
 			<package>https://github.com/lepidus/carinianaPreservation/releases/download/v2.0.0.1/carinianaPreservation.tar.gz</package>
 			<compatibility application="ojs2">
@@ -12470,6 +12491,16 @@ the registration of DOIs with mEDRA.</p>]]></description>
 			<description locale="pt_BR">Ajustes no envio de dados: preserva caracteres especiais no XML e envia a planilha no formato CSV.</description>
 			<description locale="es">Ajustes en el envío de datos: preserva caracteres especiales en el XML y envía la hoja de cálculo en formato CSV.</description>
 		</release>
+		<release date="2026-07-08" version="2.0.0.5" md5="7f2e380d4591664e2e53c9e234502518">
+			<package>https://github.com/lepidus/carinianaPreservation/releases/download/v2.0.0.5/carinianaPreservation.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>~3.4.0.0</version>
+			</compatibility>
+			<certification type="reviewed"/>
+			<description locale="en">Improves security by protecting sensitive actions, validating attachment types and the CC email address, and handling attachments and temporary files more securely.</description>
+			<description locale="pt_BR">Reforça a segurança de ações sensíveis, valida os tipos de anexo e o endereço de e-mail em cópia e melhora o tratamento de anexos e arquivos temporários.</description>
+			<description locale="es">Refuerza la seguridad de las acciones sensibles, valida los tipos de archivo adjunto y la dirección de correo en copia, y mejora el manejo de archivos adjuntos y temporales.</description>
+		</release>
 		<release date="2025-10-09" version="3.0.0.0" md5="bf602a1d0498998f17ce2c1dcbc3854e">
 			<package>https://github.com/lepidus/carinianaPreservation/releases/download/v3.0.0.0/carinianaPreservation.tar.gz</package>
 			<compatibility application="ojs2">
@@ -12489,6 +12520,16 @@ the registration of DOIs with mEDRA.</p>]]></description>
 			<description locale="en">Adjustments in data delivery: preserves special characters in the XML and sends the spreadsheet in CSV format.</description>
 			<description locale="pt_BR">Ajustes no envio de dados: preserva caracteres especiais no XML e envia a planilha no formato CSV.</description>
 			<description locale="es">Ajustes en el envío de datos: preserva caracteres especiales en el XML y envía la hoja de cálculo en formato CSV.</description>
+		</release>
+		<release date="2026-07-08" version="3.0.0.4" md5="62cddd2973958c1bcf77e3df743a1be7">
+			<package>https://github.com/lepidus/carinianaPreservation/releases/download/v3.0.0.4/carinianaPreservation.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>~3.5.0.0</version>
+			</compatibility>
+			<certification type="reviewed"/>
+			<description locale="en">Improves security by protecting sensitive actions, validating attachment types and the CC email address, and handling attachments and temporary files more securely.</description>
+			<description locale="pt_BR">Reforça a segurança de ações sensíveis, valida os tipos de anexo e o endereço de e-mail em cópia e melhora o tratamento de anexos e arquivos temporários.</description>
+			<description locale="es">Refuerza la seguridad de las acciones sensibles, valida los tipos de archivo adjunto y la dirección de correo en copia, y mejora el manejo de archivos adjuntos y temporales.</description>
 		</release>
 	</plugin>
 	<plugin category="blocks" product="navigation">
