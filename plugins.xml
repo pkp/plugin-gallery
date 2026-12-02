@@ -13231,8 +13231,8 @@ the registration of DOIs with mEDRA.</p>]]></description>
 			<institution>STNT Tecnologia da Informação LTDA</institution>
 			<email>support@ojsbr.com</email>
 		</maintainer>
-		<release date="2026-09-15" version="1.0.2.0" md5="fc10d13275b3b1cc8ab305ecffaf3ffd">
-			<package>https://github.com/OJSBR/blindReviewGuard/releases/download/1.0.2.0/blindReviewGuard-1.0.2.0.tar.gz</package>
+		<release date="2026-11-26" version="5.0.0.0" md5="2bbea106c13a46d0e481f8154ea63a1c">
+			<package>https://github.com/OJSBR/blindReviewGuard/releases/download/5.0.0.0/blindReviewGuard-5.0.0.0.tar.gz</package>
 			<compatibility application="ojs2">
 				<version>~3.5.0.0</version>
 			</compatibility>
