@@ -13231,8 +13231,8 @@ the registration of DOIs with mEDRA.</p>]]></description>
 			<institution>STNT Tecnologia da Informação LTDA</institution>
 			<email>support@ojsbr.com</email>
 		</maintainer>
-		<release date="2026-09-30" version="0.5.0.0" md5="252f4c282aca31aee164fe9be22eeffc">
-			<package>https://github.com/OJSBR/pdfFlipbook/releases/download/0.5.0.0-omp3.5/pdfFlipbook-0.5.0.0-omp3.5.tar.gz</package>
+		<release date="2026-11-26" version="5.0.0.0" md5="94ea2efd914b176a1e4ab9e40743b889">
+			<package>https://github.com/OJSBR/pdfFlipbook/releases/download/5.0.0.0/pdfFlipbook-5.0.0.0.tar.gz</package>
 			<compatibility application="omp">
 				<version>~3.5.0.0</version>
 			</compatibility>
