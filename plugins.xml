@@ -10873,6 +10873,17 @@ the registration of DOIs with mEDRA.</p>]]></description>
 			<description locale="pt_BR">Adapta o plugin para o OJS 3.5.0.</description>
 			<description locale="es_ES">Adapta el modulo para OJS 3.5.0.</description>
 		</release>
+		<release date="2026-11-30" version="3.0.1.0" md5="f46206ae09e5c9076a8e12361691ce3f">
+			<package>https://github.com/lepidus/doiInSummary/releases/download/v3.0.1.0/doiInSummary.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>~3.5.0.0</version>
+			</compatibility>
+			<certification type="reviewed"/>
+			<description locale="en">Address OJS 3.5 review feedback on DOI display, asset loading, and installation docs</description>
+			<description locale="en_US">Address OJS 3.5 review feedback on DOI display, asset loading, and installation docs</description>
+			<description locale="pt_BR">Atender às sugestões da revisão para o OJS 3.5 sobre a exibição do DOI, o carregamento de CSS e JavaScript e as instruções de instalação</description>
+			<description locale="es_ES">Atender las sugerencias de la revisión para OJS 3.5 sobre la visualización del DOI, la carga de CSS y JavaScript y las instrucciones de instalación</description>
+		</release>
 	</plugin>
 	<plugin category="themes" product="gopher">
 		<name locale="en">Gopher Theme</name>
