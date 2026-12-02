@@ -13231,8 +13231,8 @@ the registration of DOIs with mEDRA.</p>]]></description>
 			<institution>STNT Tecnologia da Informação LTDA</institution>
 			<email>support@ojsbr.com</email>
 		</maintainer>
-		<release date="2026-10-10" version="1.0.2.1" md5="c60311926e2775657d27c567029447dd">
-			<package>https://github.com/OJSBR/controlledVocabSplitter/releases/download/1.0.2.1/controlledVocabSplitter-1.0.2.1.tar.gz</package>
+		<release date="2026-11-26" version="5.0.0.0" md5="25cf5465ea8e394549618f7fa2cf5d20">
+			<package>https://github.com/OJSBR/controlledVocabSplitter/releases/download/5.0.0.0/controlledVocabSplitter-5.0.0.0.tar.gz</package>
 			<compatibility application="ojs2">
 				<version>~3.5.0.0</version>
 			</compatibility>
