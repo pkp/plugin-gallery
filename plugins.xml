@@ -4617,6 +4617,41 @@
 			<description>Bugfix release of the plugin for OJS 3.5.0</description>
 		</release>
 	</plugin>
+	<plugin category="generic" product="crossref">
+		<name locale="en">Crossref DOI Registration for OMP</name>
+		<name locale="en_US">Crossref DOI Registration for OMP</name>
+		<name locale="pt_BR">Registro de DOI na Crossref para o OMP</name>
+		<homepage>https://github.com/OJSBR/crossref</homepage>
+		<summary locale="en">Registers the DOIs of books and chapters with Crossref and exports the Crossref book deposit XML, for OMP, which has no Crossref registration agency of its own.</summary>
+		<summary locale="en_US">Registers the DOIs of books and chapters with Crossref and exports the Crossref book deposit XML, for OMP, which has no Crossref registration agency of its own.</summary>
+		<summary locale="pt_BR">Registra na Crossref os DOIs de livros e capítulos e exporta o XML de depósito de livro da Crossref, para o OMP, que não tem agência Crossref própria.</summary>
+		<description locale="en"><![CDATA[<p>OMP 3.4 and 3.5 have the DOI framework of the core but, unlike OJS, no Crossref registration agency, so a press can assign DOIs and cannot deposit them. This plugin plugs into that framework as a registration agency: DOIs are assigned and deposited from the DOIs page as in OJS, in test mode or for real, and the deposit XML can be exported.</p><p>A book goes as a monograph or, for an edited volume, as an edited book with its volume editors; its chapters as content items with their own contributors, pages and publication dates, in the Crossref 5.3.1 book schema with ORCID iDs. A deposit that fails, also without an answer from Crossref, ends in an error status with the message. It is based on PKP's Crossref plugin for OJS and is meant for OMP only.</p>]]></description>
+		<description locale="en_US"><![CDATA[<p>OMP 3.4 and 3.5 have the DOI framework of the core but, unlike OJS, no Crossref registration agency, so a press can assign DOIs and cannot deposit them. This plugin plugs into that framework as a registration agency: DOIs are assigned and deposited from the DOIs page as in OJS, in test mode or for real, and the deposit XML can be exported.</p><p>A book goes as a monograph or, for an edited volume, as an edited book with its volume editors; its chapters as content items with their own contributors, pages and publication dates, in the Crossref 5.3.1 book schema with ORCID iDs. A deposit that fails, also without an answer from Crossref, ends in an error status with the message. It is based on PKP's Crossref plugin for OJS and is meant for OMP only.</p>]]></description>
+		<description locale="pt_BR"><![CDATA[<p>O OMP 3.4 e 3.5 têm o framework de DOI do núcleo, mas, diferente do OJS, nenhuma agência Crossref, então a editora atribui DOIs e não consegue depositá-los. Este plugin entra nesse framework como agência de registro: os DOIs são atribuídos e depositados na página de DOIs como no OJS, em modo de teste ou para valer, e o XML de depósito pode ser exportado.</p><p>O livro vai como monografia ou, numa obra organizada, como livro editado com os organizadores do volume; os capítulos como itens de conteúdo com seus próprios contribuidores, páginas e datas de publicação, no schema de livro 5.3.1 da Crossref, com ORCID iD. Um depósito que falha, também sem resposta da Crossref, termina em status de erro com a mensagem. É baseado no plugin Crossref da PKP para o OJS e serve só ao OMP.</p>]]></description>
+		<maintainer>
+			<name>OJSBR</name>
+			<institution>STNT Tecnologia da Informação LTDA</institution>
+			<email>support@ojsbr.com</email>
+		</maintainer>
+		<release date="2026-12-01" version="5.0.0.0" md5="ec2ab8093c2d0a691901258612dced7c">
+			<package>https://github.com/OJSBR/crossref/releases/download/5.0.0.0/crossref-5.0.0.0.tar.gz</package>
+			<compatibility application="omp">
+				<version>~3.5.0.0</version>
+			</compatibility>
+			<certification type="reviewed"/>
+			<description locale="en">OMP 3.5 release.</description>
+			<description locale="en_US">OMP 3.5 release.</description>
+		</release>
+		<release date="2026-12-01" version="4.0.0.0" md5="a9c15360f9052b57b9bcb15091ec9b31">
+			<package>https://github.com/OJSBR/crossref/releases/download/4.0.0.0/crossref-4.0.0.0.tar.gz</package>
+			<compatibility application="omp">
+				<version>~3.4.0.0</version>
+			</compatibility>
+			<certification type="reviewed"/>
+			<description locale="en">OMP 3.4 release.</description>
+			<description locale="en_US">OMP 3.4 release.</description>
+		</release>
+	</plugin>
 	<plugin category="themes" product="immersion">
 		<name locale="en">Immersion</name>
 		<name locale="en_US">Immersion</name>
