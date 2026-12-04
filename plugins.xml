@@ -12777,6 +12777,35 @@ the registration of DOIs with mEDRA.</p>]]></description>
 			<description>Release for OJS 3.4</description>
 		</release>
 	</plugin>
+	<plugin category="generic" product="reviewerDirectory">
+		<name locale="en">Reviewer Directory</name>
+		<name locale="en_US">Reviewer Directory</name>
+		<name locale="pt_BR">Diretório de avaliadores</name>
+		<homepage>https://github.com/OJSBR/reviewerDirectory</homepage>
+		<summary locale="en">An editors-only directory of the reviewer pool: profiles, availability, review indices, filters, an export to CSV or XLSX, and the list of reviewers of a period or an issue.</summary>
+		<summary locale="en_US">An editors-only directory of the reviewer pool: profiles, availability, review indices, filters, an export to CSV or XLSX, and the list of reviewers of a period or an issue.</summary>
+		<summary locale="pt_BR">Diretório dos avaliadores, só para editores: perfis, disponibilidade, índices de avaliação, filtros, exportação em CSV ou XLSX e a nominata de um período ou edição.</summary>
+		<description locale="en"><![CDATA[<p>When an editor chooses a reviewer, OJS and OMP show a few numbers per person, inside one submission. This plugin gives the editors a page with the whole reviewer pool of the journal or press: tiles by situation (available, reviewing, overdue, never reviewed, without ORCID), indices of the listed group (acceptance, reviews on time, average days), filters (interests, country, ORCID, months without reviewing), configurable columns and an export to CSV or XLSX. A second tab lists the reviewers who completed reviews in a period or an issue, for the yearly acknowledgement.</p><p>It is for managers, section editors and administrators. The numbers of each reviewer are the same for everyone; which submission a reviewer is reviewing, or has reviewed, is shown only where the dashboard shows it (to managers, and to a section editor for the submissions they are assigned to), never for submissions the user wrote or reviews. It reads the reviewer data of the core with a few grouped queries and stores nothing.</p>]]></description>
+		<description locale="en_US"><![CDATA[<p>When an editor chooses a reviewer, OJS and OMP show a few numbers per person, inside one submission. This plugin gives the editors a page with the whole reviewer pool of the journal or press: tiles by situation (available, reviewing, overdue, never reviewed, without ORCID), indices of the listed group (acceptance, reviews on time, average days), filters (interests, country, ORCID, months without reviewing), configurable columns and an export to CSV or XLSX. A second tab lists the reviewers who completed reviews in a period or an issue, for the yearly acknowledgement.</p><p>It is for managers, section editors and administrators. The numbers of each reviewer are the same for everyone; which submission a reviewer is reviewing, or has reviewed, is shown only where the dashboard shows it (to managers, and to a section editor for the submissions they are assigned to), never for submissions the user wrote or reviews. It reads the reviewer data of the core with a few grouped queries and stores nothing.</p>]]></description>
+		<description locale="pt_BR"><![CDATA[<p>Na hora de escolher um avaliador, o OJS e o OMP mostram alguns números por pessoa, dentro de uma submissão. Este plugin dá aos editores uma página com todos os avaliadores da revista ou editora: quadros por situação (livres, avaliando, em atraso, nunca avaliaram, sem ORCID), índices do grupo listado (aceite, pareceres no prazo, média de dias), filtros (interesses, país, ORCID, meses sem avaliar), colunas configuráveis e exportação em CSV ou XLSX. Uma segunda aba lista os avaliadores que concluíram avaliações num período ou numa edição, para a nominata anual.</p><p>É para gestores, editores de seção e administradores. Os números de cada avaliador são os mesmos para todos; qual submissão um avaliador está avaliando, ou avaliou, só aparece onde o painel mostra (aos gestores, e ao editor de seção nas submissões em que está designado), nunca nas submissões de que o usuário é autor ou avaliador. Lê os dados de avaliadores do núcleo com poucas consultas agrupadas e não grava nada.</p>]]></description>
+		<maintainer>
+			<name>OJSBR</name>
+			<institution>STNT Tecnologia da Informação LTDA</institution>
+			<email>support@ojsbr.com</email>
+		</maintainer>
+		<release date="2026-12-01" version="5.0.1.2" md5="eda27904eb004eb2fddf7d0d80a67b26">
+			<package>https://github.com/OJSBR/reviewerDirectory/releases/download/5.0.1.2/reviewerDirectory-5.0.1.2.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>~3.5.0.2</version>
+			</compatibility>
+			<compatibility application="omp">
+				<version>~3.5.0.2</version>
+			</compatibility>
+			<certification type="reviewed"/>
+			<description locale="en">OJS and OMP 3.5 release (3.5.0.2 or later).</description>
+			<description locale="en_US">OJS and OMP 3.5 release (3.5.0.2 or later).</description>
+		</release>
+	</plugin>
 	<plugin category="themes" product="individualizeTheme">
 		<name locale="en">Individualize Theme by Publia</name>
 		<name locale="en_US">Individualize Theme by Publia</name>
