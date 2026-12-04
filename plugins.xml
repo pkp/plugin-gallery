@@ -9823,6 +9823,32 @@ the registration of DOIs with mEDRA.</p>]]></description>
 			<description locale="pt_BR">Correção de segurança: textos que começam com símbolos de fórmula agora são exportados como texto, para que não sejam interpretados como fórmulas quando o relatório é aberto em uma planilha.</description>
 		</release>
 	</plugin>
+	<plugin category="generic" product="ojsbrSubmissionQueueReport">
+		<name locale="en">Submission Report</name>
+		<name locale="en_US">Submission Report</name>
+		<name locale="pt_BR">Relatório de submissões</name>
+		<homepage>https://github.com/OJSBR/ojsbrSubmissionQueueReport</homepage>
+		<summary locale="en">A report of the editorial dashboard lists for editors: the numbers, filters, the editors and the reviewers with their deadlines, and an export to CSV or XLSX.</summary>
+		<summary locale="en_US">A report of the editorial dashboard lists for editors: the numbers, filters, the editors and the reviewers with their deadlines, and an export to CSV or XLSX.</summary>
+		<summary locale="pt_BR">Relatório das listas do painel editorial para editores: números, filtros, editores e avaliadores com prazos, e exportação em CSV ou XLSX.</summary>
+		<description locale="en"><![CDATA[<p>OJS 3.5 replaced the submission report of earlier versions with the editorial dashboard, which shows one list at a time and exports nothing. This plugin adds a report page under Statistics: the tiles of the dashboard lists with the same numbers, the main situation of each submission, filters (section, issue, category, editor, stage, dates, inactivity), the editors and the reviewers of the current round with their deadlines, and an export of the submissions or of the reviews to CSV or XLSX.</p><p>It follows the access rules of the dashboard: managers see the whole journal, section editors and assistants only their submissions, and inside each submission the report hides what the dashboard hides (the other reviewers from an author or a reviewer of the submission, the authors in a double-anonymous review, declined reviews from those who are not editors of the stage). Incomplete submissions have a list of their own instead of counting as work in progress. The lists come from the core collectors; nothing is stored and no core template is replaced.</p>]]></description>
+		<description locale="en_US"><![CDATA[<p>OJS 3.5 replaced the submission report of earlier versions with the editorial dashboard, which shows one list at a time and exports nothing. This plugin adds a report page under Statistics: the tiles of the dashboard lists with the same numbers, the main situation of each submission, filters (section, issue, category, editor, stage, dates, inactivity), the editors and the reviewers of the current round with their deadlines, and an export of the submissions or of the reviews to CSV or XLSX.</p><p>It follows the access rules of the dashboard: managers see the whole journal, section editors and assistants only their submissions, and inside each submission the report hides what the dashboard hides (the other reviewers from an author or a reviewer of the submission, the authors in a double-anonymous review, declined reviews from those who are not editors of the stage). Incomplete submissions have a list of their own instead of counting as work in progress. The lists come from the core collectors; nothing is stored and no core template is replaced.</p>]]></description>
+		<description locale="pt_BR"><![CDATA[<p>O OJS 3.5 trocou o relatório de submissões das versões anteriores pelo painel editorial, que mostra uma lista por vez e não exporta nada. Este plugin acrescenta uma página de relatório em Estatísticas: os quadros das listas do painel com os mesmos números, a situação principal de cada submissão, filtros (seção, edição, categoria, editor, etapa, datas, inatividade), os editores e os avaliadores da rodada atual com seus prazos, e a exportação das submissões ou das avaliações em CSV ou XLSX.</p><p>Segue as regras de acesso do painel: gestores veem a revista inteira, editores de seção e assistentes só as suas submissões, e dentro de cada submissão o relatório esconde o que o painel esconde (os outros avaliadores de quem é autor ou avaliador da submissão, os autores numa avaliação duplo-cega, as avaliações recusadas de quem não é editor da etapa). As submissões incompletas têm uma lista própria em vez de contarem como trabalho em andamento. As listas vêm dos coletores do núcleo; nada é gravado e nenhum template do núcleo é substituído.</p>]]></description>
+		<maintainer>
+			<name>OJSBR</name>
+			<institution>STNT Tecnologia da Informação LTDA</institution>
+			<email>support@ojsbr.com</email>
+		</maintainer>
+		<release date="2026-12-01" version="5.0.2.1" md5="1c0d8f770538c38a88947ef038bcd1ad">
+			<package>https://github.com/OJSBR/ojsbrSubmissionQueueReport/releases/download/5.0.2.1/ojsbrSubmissionQueueReport-5.0.2.1.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>~3.5.0.5</version>
+			</compatibility>
+			<certification type="reviewed"/>
+			<description locale="en">OJS 3.5 release (3.5.0.5 or later).</description>
+			<description locale="en_US">OJS 3.5 release (3.5.0.5 or later).</description>
+		</release>
+	</plugin>
 	<plugin category="generic" product="epubViewer">
 		<name locale="en">Bibi Epub Viewer</name>
 		<name locale="en_US">Bibi Epub Viewer</name>
