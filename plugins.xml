@@ -3896,6 +3896,14 @@
 			<certification type="official" />
 			<description>Compatibility release for OJS 3.5.0-4.</description>
 		</release>
+		<release date="2026-12-03" version="3.5.0.2" md5="31cf3caa1960303f632580f42683b1cc">
+			<package>https://github.com/pkp/bootstrap3/releases/download/v3_5_0-2/bootstrap3-v3_5_0-2.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>~3.5.0.4</version>
+			</compatibility>
+			<certification type="official" />
+			<description>Security and bug fix release for OJS 3.5.0-4 and later.</description>
+		</release>
 	</plugin>
 	<plugin category="themes" product="classic">
 		<name locale="en">Classic</name>
