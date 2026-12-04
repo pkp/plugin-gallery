@@ -11567,6 +11567,41 @@ the registration of DOIs with mEDRA.</p>]]></description>
 			<description locale="es_ES">Agrega cifrado de las respuestas de los usuarios</description>
 			<description locale="pt_BR">Adiciona criptografia das respostas dos usuários</description>
 		</release>
+		<release date="2026-12-04" version="0.10.2.1" md5="fc966e8caf026252eb4f429709fe594c">
+			<package>https://github.com/lepidus/deiaSurvey/releases/download/v0.10.2.1/deiaSurvey.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>3.3.0.0</version>
+				<version>3.3.0.1</version>
+				<version>3.3.0.2</version>
+				<version>3.3.0.3</version>
+				<version>3.3.0.4</version>
+				<version>3.3.0.5</version>
+				<version>3.3.0.6</version>
+				<version>3.3.0.7</version>
+				<version>3.3.0.8</version>
+				<version>3.3.0.9</version>
+				<version>3.3.0.10</version>
+				<version>~3.3.0.0</version>
+			</compatibility>
+			<compatibility application="ops">
+				<version>3.3.0.0</version>
+				<version>3.3.0.1</version>
+				<version>3.3.0.2</version>
+				<version>3.3.0.3</version>
+				<version>3.3.0.4</version>
+				<version>3.3.0.5</version>
+				<version>3.3.0.6</version>
+				<version>3.3.0.7</version>
+				<version>3.3.0.8</version>
+				<version>3.3.0.9</version>
+				<version>3.3.0.10</version>
+				<version>~3.3.0.0</version>
+			</compatibility>
+			<certification type="reviewed"/>
+			<description locale="en_US">Fixes PostgreSQL installation and recovery, preserves survey responses, improves ORCID authentication, invitations and the profile, and adds aggregate context reports with restricted access to detailed responses.</description>
+			<description locale="es_ES">Corrige la instalación y recuperación en PostgreSQL, conserva las respuestas, mejora la autenticación con ORCID, las invitaciones y el perfil, y añade informes agregados por contexto con acceso restringido a las respuestas detalladas.</description>
+			<description locale="pt_BR">Corrige a instalação e recuperação no PostgreSQL, preserva as respostas, melhora a autenticação com ORCID, os convites e o perfil e adiciona relatórios agregados por contexto com acesso restrito às respostas detalhadas.</description>
+		</release>
 		<release date="2025-06-20" version="1.2.1.0" md5="db061af00f44103f5bbaa716ea21a99d">
 			<package>https://github.com/lepidus/deiaSurvey/releases/download/v1.2.1.0/deiaSurvey.tar.gz</package>
 			<compatibility application="ojs2">
@@ -11644,6 +11679,32 @@ the registration of DOIs with mEDRA.</p>]]></description>
 			<description locale="en">Adds encryption of users responses</description>
 			<description locale="es">Agrega cifrado de las respuestas de los usuarios</description>
 			<description locale="pt_BR">Adiciona criptografia das respostas dos usuários</description>
+		</release>
+		<release date="2026-12-04" version="1.9.2.1" md5="31acb9e3b310c8a4ba18d79f5bcb7988">
+			<package>https://github.com/lepidus/deiaSurvey/releases/download/v1.9.2.1/deiaSurvey.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>~3.4.0.0</version>
+			</compatibility>
+			<compatibility application="ops">
+				<version>~3.4.0.0</version>
+			</compatibility>
+			<certification type="reviewed"/>
+			<description locale="en">Fixes PostgreSQL installation and recovery, preserves survey responses and localized text in question block exports, improves ORCID authentication, invitations and the profile, and adds aggregate context reports with restricted access to detailed responses.</description>
+			<description locale="es">Corrige la instalación y recuperación en PostgreSQL, conserva las respuestas y los textos localizados al exportar bloques de preguntas, mejora la autenticación con ORCID, las invitaciones y el perfil, y añade informes agregados por contexto con acceso restringido a las respuestas detalladas.</description>
+			<description locale="pt_BR">Corrige a instalação e recuperação no PostgreSQL, preserva as respostas e os textos localizados na exportação de blocos de perguntas, melhora a autenticação com ORCID, os convites e o perfil e adiciona relatórios agregados por contexto com acesso restrito às respostas detalhadas.</description>
+		</release>
+		<release date="2026-12-04" version="2.0.2.1" md5="e9e89d0cefb0f5327b9633b17b281590">
+			<package>https://github.com/lepidus/deiaSurvey/releases/download/v2.0.2.1/deiaSurvey.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>~3.5.0.0</version>
+			</compatibility>
+			<compatibility application="ops">
+				<version>~3.5.0.0</version>
+			</compatibility>
+			<certification type="reviewed"/>
+			<description locale="en">Fixes PostgreSQL installation and recovery, preserves survey responses, improves ORCID authentication, invitations and the profile, and fixes localized text in question block exports.</description>
+			<description locale="es">Corrige la instalación y recuperación en PostgreSQL, conserva las respuestas, mejora la autenticación con ORCID, las invitaciones y el perfil, y corrige los textos localizados al exportar bloques de preguntas.</description>
+			<description locale="pt_BR">Corrige a instalação e recuperação no PostgreSQL, preserva as respostas, melhora a autenticação com ORCID, os convites e o perfil e corrige os textos localizados na exportação de blocos de perguntas.</description>
 		</release>
 	</plugin>
 	<plugin category="generic" product="credit">
