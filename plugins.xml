@@ -13377,4 +13377,28 @@ the registration of DOIs with mEDRA.</p>]]></description>
 			<description locale="en_US">OJS 3.4 release.</description>
 		</release>
 	</plugin>
+	<plugin category="generic" product="scriptvise">
+		<name locale="en">Scriptvise: Plagiarism + AI Detection</name>
+		<name locale="en_US">Scriptvise: Plagiarism + AI Detection</name>
+		<homepage>https://github.com/indianstark/scriptvise-ojs-plugin</homepage>
+		<summary locale="en">Check submission files for plagiarism and AI-generated text with Scriptvise, beside each file in the editorial workflow.</summary>
+		<summary locale="en_US">Check submission files for plagiarism and AI-generated text with Scriptvise, beside each file in the editorial workflow.</summary>
+		<description locale="en"><![CDATA[<p>Adds a <strong>Check plagiarism</strong> action beside every PDF and Word file in the Submission, Review and Copyediting file lists. Editors start a Plagiarism + AI Detection check with one click; the dialog then shows the similarity score with the top matching sources, the AI-detection share, and a PDF report to download.</p><p><strong>Requires a Scriptvise publisher account with prepaid credit</strong> (a paid third-party service, scriptvise.com). Checks are paid from the publisher's credit; editors see no prices. The submission file is sent to Scriptvise only when an editor starts a check. Optionally, authors get a link to check their own manuscript on scriptvise.com.</p>]]></description>
+		<description locale="en_US"><![CDATA[<p>Adds a <strong>Check plagiarism</strong> action beside every PDF and Word file in the Submission, Review and Copyediting file lists. Editors start a Plagiarism + AI Detection check with one click; the dialog then shows the similarity score with the top matching sources, the AI-detection share, and a PDF report to download.</p><p><strong>Requires a Scriptvise publisher account with prepaid credit</strong> (a paid third-party service, scriptvise.com). Checks are paid from the publisher's credit; editors see no prices. The submission file is sent to Scriptvise only when an editor starts a check. Optionally, authors get a link to check their own manuscript on scriptvise.com.</p>]]></description>
+		<maintainer>
+			<name>Scriptvise</name>
+			<institution>SASACO L.L.C-FZ</institution>
+			<email>support@scriptvise.com</email>
+		</maintainer>
+		<release date="2026-12-03" version="1.0.2.0" md5="084b3e6aaa444d7ca68563069b3bb31c">
+			<package>https://github.com/indianstark/scriptvise-ojs-plugin/releases/download/v1.0.2.0/scriptvise-1.0.2.0.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>~3.4.0.0</version>
+				<version>~3.5.0.0</version>
+			</compatibility>
+			<certification type="reviewed"/>
+			<description locale="en">First release in the Plugin Gallery, for OJS 3.4 and 3.5.</description>
+			<description locale="en_US">First release in the Plugin Gallery, for OJS 3.4 and 3.5.</description>
+		</release>
+	</plugin>
 </plugins>
