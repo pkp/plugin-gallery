@@ -8063,8 +8063,8 @@
 		<homepage>https://github.com/RBoelter/citations</homepage>
 		<summary locale="en">Shows the total number of citations and a "cited by" article list from Scopus and/or Crossref.</summary>
 		<summary locale="en_US">Shows the total number of citations and a "cited by" article list from Scopus and/or Crossref.</summary>
-		<description locale="en"><![CDATA[<p>This plugin uses the DOI of an article to get all citations from Scopus and/or Crossref. Google Scholar and PubMed are also supported. The count and list of citations is displayed in the sidebar of the article details. It is possible to choose between the different providers and display only the amount of results if the list is not desired.</p> <p>For more information check <a href="https://github.com/RBoelter/citations">GitHub</a></p>]]></description>
-		<description locale="en_US"><![CDATA[<p>This plugin uses the DOI of an article to get all citations from Scopus and/or Crossref. Google Scholar and PubMed are also supported. The count and list of citations is displayed in the sidebar of the article details. It is possible to choose between the different providers and display only the amount of results if the list is not desired.</p> <p>For more information check <a href="https://github.com/RBoelter/citations">GitHub</a></p>]]></description>
+		<description locale="en"><![CDATA[<p>This plugin uses the DOI of an article to get its citations from Scopus and/or Crossref. Google Scholar and Europe PMC are also supported. The count and list of citations are displayed in the article details. It is possible to choose between the different providers and to display only the number of citations if the list is not desired.</p> <p>The citations are fetched by the journal's server, only for the journal's own published articles, and cached for a day. Crossref and Scopus receive the article's DOI together with the journal's own Crossref credentials or Scopus API key; Europe PMC receives the DOI. The reader's browser does not contact these services.</p> <p>For more information check <a href="https://github.com/RBoelter/citations">GitHub</a></p>]]></description>
+		<description locale="en_US"><![CDATA[<p>This plugin uses the DOI of an article to get its citations from Scopus and/or Crossref. Google Scholar and Europe PMC are also supported. The count and list of citations are displayed in the article details. It is possible to choose between the different providers and to display only the number of citations if the list is not desired.</p> <p>The citations are fetched by the journal's server, only for the journal's own published articles, and cached for a day. Crossref and Scopus receive the article's DOI together with the journal's own Crossref credentials or Scopus API key; Europe PMC receives the DOI. The reader's browser does not contact these services.</p> <p>For more information check <a href="https://github.com/RBoelter/citations">GitHub</a></p>]]></description>
 		<maintainer>
 			<name>Ronny Bölter</name>
 			<institution>Leibniz Institute for Psychology (ZPID), Trier, Germany</institution>
@@ -8132,21 +8132,21 @@
 			<certification type="reviewed"/>
 			<description>The plugin was completely rewritten for OJS 3.4 and to clean up old (terrible) code and replace it with new, more maintainable, Sonarqube-tested code.</description>
 		</release>
-		<release date="2026-09-17" version="3.4.0.3" md5="45686a8bc8c283b09e31347d4ac50ea0">
-			<package>https://github.com/RBoelter/citations/releases/download/v3_4_0-3/citations-v3_4_0-3.tar.gz</package>
+		<release date="2026-12-05" version="3.4.0.4" md5="d29cb824bb22f8d37d19d82dc069a3ec">
+			<package>https://github.com/RBoelter/citations/releases/download/v3_4_0-4/citations-v3_4_0-4.tar.gz</package>
 			<compatibility application="ojs2">
 				<version>~3.4.0.0</version>
 			</compatibility>
 			<certification type="reviewed"/>
-			<description>Fixes the Europe PMC citation count (an unscoped, unquoted DOI query matched free text instead of citing references, undercounting massively) and a PHP 8.1 json_decode() deprecation notice on unconfigured installs.</description>
+			<description>Security and review fixes: the citations endpoint only serves the journal's own published articles and caches the results; stored Scopus and Crossref credentials are never sent back to the browser or written to the log; the article page no longer inserts service responses as HTML; the "total number of citations" setting takes effect. Crossref now lists every type of citing work. Also fixes the Europe PMC count and a PHP 8.1 deprecation notice.</description>
 		</release>
-		<release date="2026-09-17" version="3.5.0.2" md5="dded42e8323168ee1d7c61435718090f">
-			<package>https://github.com/RBoelter/citations/releases/download/v3_5_0-2/citations-v3_5_0-2.tar.gz</package>
+		<release date="2026-12-05" version="3.5.0.3" md5="f2bbb64f4d8936e2d36e802321573b19">
+			<package>https://github.com/RBoelter/citations/releases/download/v3_5_0-3/citations-v3_5_0-3.tar.gz</package>
 			<compatibility application="ojs2">
 				<version>~3.5.0.0</version>
 			</compatibility>
 			<certification type="reviewed"/>
-			<description>First plugin gallery release for OJS 3.5. Fixes the Europe PMC citation count and a PHP 8.1 json_decode() deprecation notice on unconfigured installs.</description>
+			<description>First plugin gallery release for OJS 3.5. The citations endpoint only serves the journal's own published articles and caches the results; stored Scopus and Crossref credentials are never sent back to the browser or written to the log; the article page no longer inserts service responses as HTML; the "total number of citations" setting takes effect. Crossref now lists every type of citing work. Also fixes the Europe PMC count and a PHP 8.1 deprecation notice.</description>
 		</release>
 	</plugin>
 	<plugin category="importexport" product="portico">
