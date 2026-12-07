@@ -12686,8 +12686,8 @@ the registration of DOIs with mEDRA.</p>]]></description>
 			<institution>Thoth Open Metadata in collaboration with Lepidus Tecnologia</institution>
 			<email>info@thoth.pub</email>
 		</maintainer>
-		<release date="2026-10-09" version="1.0.0.0" md5="3759c30ea9c657e438e56eaea6279724">
-			<package>https://github.com/thoth-pub/thoth-omp-plugin/releases/download/v1.0.0.0/thoth.tar.gz</package>
+		<release date="2026-12-07" version="1.0.0.1" md5="e460bd94332f9046e854a90dc194a936">
+			<package>https://github.com/thoth-pub/thoth-omp-plugin/releases/download/v1.0.0.1/thoth-omp-3.3.tar.gz</package>
 			<compatibility application="omp">
 				<version>3.3.0.0</version>
 				<version>3.3.0.1</version>
@@ -12702,33 +12702,33 @@ the registration of DOIs with mEDRA.</p>]]></description>
 				<version>3.3.0.10</version>
 				<version>~3.3.0.0</version>
 			</compatibility>
-			<description locale="en">Initial stable release for OMP 3.3.0</description>
-			<description locale="en_US">Initial stable release for OMP 3.3.0</description>
-			<description locale="pt_BR">Versão estável inicial para OMP 3.3.0</description>
-			<description locale="es">Versión estable inicial para OMP 3.3.0</description>
-			<description locale="es_ES">Versión estable inicial para OMP 3.3.0</description>
+			<description locale="en">Register selected publication versions, link existing Thoth works, and improve registration and synchronization recovery.</description>
+			<description locale="en_US">Register selected publication versions, link existing Thoth works, and improve registration and synchronization recovery.</description>
+			<description locale="pt_BR">Permite registrar versões selecionadas de publicações, vincular obras existentes no Thoth e melhorar a recuperação após falhas de registro e sincronização.</description>
+			<description locale="es">Permite registrar versiones seleccionadas de publicaciones, vincular obras existentes en Thoth y mejorar la recuperación tras fallos de registro y sincronización.</description>
+			<description locale="es_ES">Permite registrar versiones seleccionadas de publicaciones, vincular obras existentes en Thoth y mejorar la recuperación tras fallos de registro y sincronización.</description>
 		</release>
-		<release date="2026-10-09" version="2.0.0.0" md5="db601f8e9e88562bc999938c6585142a">
-			<package>https://github.com/thoth-pub/thoth-omp-plugin/releases/download/v2.0.0.0/thoth.tar.gz</package>
+		<release date="2026-12-07" version="2.0.0.1" md5="0c9813df98ac61b331eb53c609135241">
+			<package>https://github.com/thoth-pub/thoth-omp-plugin/releases/download/v2.0.0.1/thoth-omp-3.4.tar.gz</package>
 			<compatibility application="omp">
 				<version>~3.4.0.0</version>
 			</compatibility>
-			<description locale="en">Initial stable release for OMP 3.4.0</description>
-			<description locale="en_US">Initial stable release for OMP 3.4.0</description>
-			<description locale="pt_BR">Versão estável inicial para OMP 3.4.0</description>
-			<description locale="es">Versión estable inicial para OMP 3.4.0</description>
-			<description locale="es_ES">Versión estable inicial para OMP 3.4.0</description>
+			<description locale="en">Register selected publication versions, link existing Thoth works, and improve registration and synchronization recovery.</description>
+			<description locale="en_US">Register selected publication versions, link existing Thoth works, and improve registration and synchronization recovery.</description>
+			<description locale="pt_BR">Permite registrar versões selecionadas de publicações, vincular obras existentes no Thoth e melhorar a recuperação após falhas de registro e sincronização.</description>
+			<description locale="es">Permite registrar versiones seleccionadas de publicaciones, vincular obras existentes en Thoth y mejorar la recuperación tras fallos de registro y sincronización.</description>
+			<description locale="es_ES">Permite registrar versiones seleccionadas de publicaciones, vincular obras existentes en Thoth y mejorar la recuperación tras fallos de registro y sincronización.</description>
 		</release>
-		<release date="2026-10-09" version="3.0.0.0" md5="bba5d97bed7d782bb89b0ff9eee210d5">
-			<package>https://github.com/thoth-pub/thoth-omp-plugin/releases/download/v3.0.0.0/thoth.tar.gz</package>
+		<release date="2026-12-07" version="3.0.0.1" md5="ec05591e41c2b403568c0a244b116643">
+			<package>https://github.com/thoth-pub/thoth-omp-plugin/releases/download/v3.0.0.1/thoth-omp-3.5.tar.gz</package>
 			<compatibility application="omp">
 				<version>~3.5.0.0</version>
 			</compatibility>
-			<description locale="en">Initial stable release for OMP 3.5.0</description>
-			<description locale="en_US">Initial stable release for OMP 3.5.0</description>
-			<description locale="pt_BR">Versão estável inicial para OMP 3.5.0</description>
-			<description locale="es">Versión estable inicial para OMP 3.5.0</description>
-			<description locale="es_ES">Versión estable inicial para OMP 3.5.0</description>
+			<description locale="en">Register selected publication versions, link existing Thoth works, and improve registration and synchronization recovery. Preserves Thoth access tokens when upgrading and bundles the Thema catalogue.</description>
+			<description locale="en_US">Register selected publication versions, link existing Thoth works, and improve registration and synchronization recovery. Preserves Thoth access tokens when upgrading and bundles the Thema catalogue.</description>
+			<description locale="pt_BR">Permite registrar versões selecionadas de publicações, vincular obras existentes no Thoth e melhorar a recuperação após falhas de registro e sincronização. Preserva os tokens de acesso do Thoth na atualização para o OMP 3.5 e inclui o catálogo Thema.</description>
+			<description locale="es">Permite registrar versiones seleccionadas de publicaciones, vincular obras existentes en Thoth y mejorar la recuperación tras fallos de registro y sincronización. Conserva los tokens de acceso de Thoth al actualizar a OMP 3.5 e incluye el catálogo Thema.</description>
+			<description locale="es_ES">Permite registrar versiones seleccionadas de publicaciones, vincular obras existentes en Thoth y mejorar la recuperación tras fallos de registro y sincronización. Conserva los tokens de acceso de Thoth al actualizar a OMP 3.5 e incluye el catálogo Thema.</description>
 		</release>
 	</plugin>
 </plugins>
