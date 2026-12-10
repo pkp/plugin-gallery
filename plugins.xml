@@ -4572,6 +4572,14 @@
 			<certification type="reviewed" />
 			<description>Initial release of the Ammonite Theme for version 3.5.0.0.</description>
 		</release>
+		<release date="2026-12-09" version="3.5.5.0" md5="114cb76a632c6b36da4eb78bc30cefb2">
+			<package>https://github.com/Godoy0722/ammoniteTheme/releases/download/v3.5.5/ammoniteTheme-3.5.5.0.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>~3.5.0.0</version>
+			</compatibility>
+			<certification type="reviewed" />
+			<description>Adds ALTCHA support to the login and lost password pages and removes the external homepage image fallback.</description>
+		</release>
 	</plugin>
 	<plugin category="generic" product="texture">
 		<name locale="en">Texture plugin</name>
