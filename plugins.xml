@@ -13401,4 +13401,48 @@ the registration of DOIs with mEDRA.</p>]]></description>
 			<description locale="en_US">OJS 3.4 release.</description>
 		</release>
 	</plugin>
+	<plugin category="blocks" product="accessibility">
+		<name locale="en">Accessibility Block (Zoom &amp; Contrast)</name>
+		<name locale="en_US">Accessibility Block (Zoom &amp; Contrast)</name>
+		<name locale="pt_BR">Bloco de Acessibilidade (Zoom e Contraste)</name>
+		<homepage>https://github.com/OJSBR/accessibility</homepage>
+		<summary locale="en">A sidebar block with reader accessibility controls: increase and decrease zoom, high contrast and reset.</summary>
+		<summary locale="en_US">A sidebar block with reader accessibility controls: increase and decrease zoom, high contrast and reset.</summary>
+		<summary locale="pt_BR">Um bloco na barra lateral com controles de acessibilidade para o leitor: aumentar e diminuir o zoom, alto contraste e redefinir.</summary>
+		<description locale="en"><![CDATA[<p>Adds a sidebar block with accessibility controls for readers: increase zoom (A+), decrease zoom (A&minus;), a high-contrast mode and reset. Zoom goes in 10% steps from 100% to 200% and scales the root font size, so themes that size text in rem or em reflow the page inside the window (themes with fixed px sizes fall back to CSS zoom), and high contrast switches the site to a black background with white text and yellow links. The reader's choices are kept in the browser and applied again on every page that shows the block, until reset.</p><p>The controls are built for assistive technology: real button elements with aria-label and aria-pressed, a visually hidden live region that announces the zoom level, and 40&nbsp;px minimum touch targets. The buttons reuse the button style of the active theme, with a fallback for themes that do not define one. The plugin modifies no core file and adds no database table; disabling it removes the block.</p>]]></description>
+		<description locale="en_US"><![CDATA[<p>Adds a sidebar block with accessibility controls for readers: increase zoom (A+), decrease zoom (A&minus;), a high-contrast mode and reset. Zoom goes in 10% steps from 100% to 200% and scales the root font size, so themes that size text in rem or em reflow the page inside the window (themes with fixed px sizes fall back to CSS zoom), and high contrast switches the site to a black background with white text and yellow links. The reader's choices are kept in the browser and applied again on every page that shows the block, until reset.</p><p>The controls are built for assistive technology: real button elements with aria-label and aria-pressed, a visually hidden live region that announces the zoom level, and 40&nbsp;px minimum touch targets. The buttons reuse the button style of the active theme, with a fallback for themes that do not define one. The plugin modifies no core file and adds no database table; disabling it removes the block.</p>]]></description>
+		<description locale="pt_BR"><![CDATA[<p>Acrescenta à barra lateral um bloco com controles de acessibilidade para o leitor: aumentar o zoom (A+), diminuir o zoom (A&minus;), modo de alto contraste e redefinir. O zoom vai de 10% em 10%, de 100% a 200%, e escala a fonte raiz, então temas com texto em rem ou em reorganizam a página dentro da janela (temas com tamanhos fixos em px usam o zoom do CSS), e o alto contraste deixa o site com fundo preto, texto branco e links amarelos. As escolhas do leitor ficam no navegador e são aplicadas de novo em toda página que mostra o bloco, até redefinir.</p><p>Os controles foram feitos para tecnologia assistiva: botões de verdade com aria-label e aria-pressed, uma região viva oculta que anuncia o nível de zoom e alvos de toque de no mínimo 40&nbsp;px. Os botões reaproveitam o estilo de botão do tema ativo, com alternativa para temas que não o definem. O plugin não altera arquivo do núcleo nem cria tabela; ao desativá-lo, o bloco some.</p>]]></description>
+		<maintainer>
+			<name>OJSBR</name>
+			<institution>STNT Tecnologia da Informação LTDA</institution>
+			<email>support@ojsbr.com</email>
+		</maintainer>
+		<release date="2026-12-08" version="5.0.0.1" md5="e7ba456bb74945b924f2863f67b634d1">
+			<package>https://github.com/OJSBR/accessibility/releases/download/5.0.0.1/accessibility-5.0.0.1.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>~3.5.0.0</version>
+			</compatibility>
+			<certification type="reviewed"/>
+			<description locale="en">OJS 3.5 release. High contrast keeps solid backgrounds, so dropdown menus stay opaque, and zoom scales the root font size, so the page reflows instead of growing sideways.</description>
+			<description locale="en_US">OJS 3.5 release. High contrast keeps solid backgrounds, so dropdown menus stay opaque, and zoom scales the root font size, so the page reflows instead of growing sideways.</description>
+		</release>
+		<release date="2026-12-08" version="4.0.0.1" md5="bc5d855760c32143f703e3f6c49d64fd">
+			<package>https://github.com/OJSBR/accessibility/releases/download/4.0.0.1/accessibility-4.0.0.1.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>~3.4.0.0</version>
+			</compatibility>
+			<certification type="reviewed"/>
+			<description locale="en">OJS 3.4 release. High contrast keeps solid backgrounds, so dropdown menus stay opaque, and zoom scales the root font size, so the page reflows instead of growing sideways.</description>
+			<description locale="en_US">OJS 3.4 release. High contrast keeps solid backgrounds, so dropdown menus stay opaque, and zoom scales the root font size, so the page reflows instead of growing sideways.</description>
+		</release>
+		<release date="2026-12-08" version="3.0.0.1" md5="d9c0e7f999df11e9ce6a123597b11f11">
+			<package>https://github.com/OJSBR/accessibility/releases/download/3.0.0.1/accessibility-3.0.0.1.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>~3.3.0.0</version>
+			</compatibility>
+			<certification type="reviewed"/>
+			<description locale="en">OJS 3.3 release. High contrast keeps solid backgrounds, so dropdown menus stay opaque, and zoom scales the root font size, so the page reflows instead of growing sideways.</description>
+			<description locale="en_US">OJS 3.3 release. High contrast keeps solid backgrounds, so dropdown menus stay opaque, and zoom scales the root font size, so the page reflows instead of growing sideways.</description>
+		</release>
+	</plugin>
 </plugins>
