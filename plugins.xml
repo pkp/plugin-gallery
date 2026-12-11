@@ -11922,6 +11922,32 @@ the registration of DOIs with mEDRA.</p>]]></description>
 			<description locale="pt_BR">Adapta o plugin para o OJS 3.5.0.</description>
 		</release>
 	</plugin>
+	<plugin category="generic" product="multipleReviewers">
+		<name locale="en">Assign Multiple Reviewers</name>
+		<name locale="en_US">Assign Multiple Reviewers</name>
+		<name locale="pt_BR">Designar vários avaliadores</name>
+		<homepage>https://github.com/OJSBR/multipleReviewers</homepage>
+		<summary locale="en">Adds "Add multiple reviewers" to the review stage, to select several reviewers at once and send each of them the review request.</summary>
+		<summary locale="en_US">Adds "Add multiple reviewers" to the review stage, to select several reviewers at once and send each of them the review request.</summary>
+		<summary locale="pt_BR">Acrescenta "Adicionar vários avaliadores" à etapa de avaliação, para escolher vários avaliadores de uma vez e enviar a cada um a solicitação de avaliação.</summary>
+		<description locale="en"><![CDATA[<p>Adds a button "Add multiple reviewers" next to "Add reviewer" in the review stage of the workflow. The editor searches the reviewers as in the core form, selects as many as needed, and sets the message, the dates and the review type once. When the form is saved, each reviewer is assigned and receives their own email, with their name and their own access link.</p><p>It reuses the core reviewer form, the same validation, permissions and email templates (including the request for a reviewer of the previous round), and assigns the reviewers one by one through the core. No core template is replaced and nothing is stored by the plugin.</p>]]></description>
+		<description locale="en_US"><![CDATA[<p>Adds a button "Add multiple reviewers" next to "Add reviewer" in the review stage of the workflow. The editor searches the reviewers as in the core form, selects as many as needed, and sets the message, the dates and the review type once. When the form is saved, each reviewer is assigned and receives their own email, with their name and their own access link.</p><p>It reuses the core reviewer form, the same validation, permissions and email templates (including the request for a reviewer of the previous round), and assigns the reviewers one by one through the core. No core template is replaced and nothing is stored by the plugin.</p>]]></description>
+		<description locale="pt_BR"><![CDATA[<p>Acrescenta o botão "Adicionar vários avaliadores" ao lado de "Adicionar avaliador" na etapa de avaliação do fluxo editorial. O editor busca os avaliadores como no formulário do núcleo, escolhe quantos precisar e define a mensagem, os prazos e o tipo de avaliação uma vez só. Ao salvar, cada avaliador é designado e recebe o seu próprio e-mail, com o seu nome e o seu link de acesso.</p><p>Reaproveita o formulário de avaliador do núcleo, a mesma validação, as mesmas permissões e os mesmos modelos de e-mail (inclusive o pedido para avaliador da rodada anterior), e designa os avaliadores um a um pelo núcleo. Nenhum template do núcleo é substituído e o plugin não grava nada.</p>]]></description>
+		<maintainer>
+			<name>OJSBR</name>
+			<institution>STNT Tecnologia da Informação LTDA</institution>
+			<email>support@ojsbr.com</email>
+		</maintainer>
+		<release date="2026-12-09" version="5.0.0.0" md5="143e9359bb3805afe8a7c267b34b015d">
+			<package>https://github.com/OJSBR/multipleReviewers/releases/download/5.0.0.0/multipleReviewers-5.0.0.0.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>~3.5.0.0</version>
+			</compatibility>
+			<certification type="reviewed"/>
+			<description locale="en">OJS 3.5 release.</description>
+			<description locale="en_US">OJS 3.5 release.</description>
+		</release>
+	</plugin>
 	<plugin category="generic" product="OASwitchboard">
 		<name locale="en">OA Switchboard Plugin</name>
 		<name locale="en_US">OA Switchboard Plugin</name>
