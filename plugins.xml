@@ -12671,10 +12671,9 @@ the registration of DOIs with mEDRA.</p>]]></description>
 			<institution>Lepidus Tecnologia</institution>
 			<email>contato@lepidus.com.br</email>
 		</maintainer>
-		<release date="2026-10-07" version="1.4.6.3" md5="22083613119f2363f2c67b5d58dbe0d2">
-			<package>https://github.com/lepidus/ReviewersControlReport/releases/download/v1.4.6.3/reviewersControlReport.tar.gz</package>
+		<release date="2026-12-14" version="1.5.0.5" md5="d00431274c40105029a853b10a5f2cf9">
+			<package>https://github.com/lepidus/ReviewersControlReport/releases/download/v1.5.0.5/reviewersControlReport.tar.gz</package>
 			<compatibility application="ojs2">
-				<version>3.3.0.0</version>
 				<version>3.3.0.1</version>
 				<version>3.3.0.2</version>
 				<version>3.3.0.3</version>
@@ -12694,8 +12693,8 @@ the registration of DOIs with mEDRA.</p>]]></description>
 			<description locale="es_ES">Informe para que los editores gestionen a los evaluadores, en Estadísticas &gt; Informes: lista los evaluadores de la revista y sus evaluaciones concluidas, permite editar a los evaluadores y exportar informes en CSV.</description>
 			<description locale="pt_BR">Relatório para os editores gerenciarem os avaliadores, em Estatísticas &gt; Relatórios: lista os avaliadores da revista e suas avaliações concluídas, permite editar avaliadores e exportar relatórios em CSV.</description>
 		</release>
-		<release date="2026-10-07" version="2.0.0.2" md5="bd88c0e9476d25da94d73801a523bfdf">
-			<package>https://github.com/lepidus/ReviewersControlReport/releases/download/v2.0.0.2/reviewersControlReport.tar.gz</package>
+		<release date="2026-12-14" version="2.1.0.5" md5="ec83a320deb2267849cc3d3353ea47d9">
+			<package>https://github.com/lepidus/ReviewersControlReport/releases/download/v2.1.0.5/reviewersControlReport.tar.gz</package>
 			<compatibility application="ojs2">
 				<version>~3.4.0.0</version>
 			</compatibility>
@@ -12706,8 +12705,8 @@ the registration of DOIs with mEDRA.</p>]]></description>
 			<description locale="es_ES">Informe para que los editores gestionen a los evaluadores, en Estadísticas &gt; Informes: lista los evaluadores de la revista y sus evaluaciones concluidas, permite editar a los evaluadores y exportar informes en CSV.</description>
 			<description locale="pt_BR">Relatório para os editores gerenciarem os avaliadores, em Estatísticas &gt; Relatórios: lista os avaliadores da revista e suas avaliações concluídas, permite editar avaliadores e exportar relatórios em CSV.</description>
 		</release>
-		<release date="2026-10-07" version="3.0.0.1" md5="3fdeb9513ae84e652ff295ce5bd7a7a3">
-			<package>https://github.com/lepidus/ReviewersControlReport/releases/download/v3.0.0.1/reviewersControlReport.tar.gz</package>
+		<release date="2026-12-14" version="3.1.0.4" md5="83c0511f6ea752a265605940794a303b">
+			<package>https://github.com/lepidus/ReviewersControlReport/releases/download/v3.1.0.4/reviewersControlReport.tar.gz</package>
 			<compatibility application="ojs2">
 				<version>~3.5.0.0</version>
 			</compatibility>
