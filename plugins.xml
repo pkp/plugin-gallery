@@ -13172,13 +13172,13 @@ the registration of DOIs with mEDRA.</p>]]></description>
 			<institution/>
 			<email>stefano@natangelo.dev</email>
 		</maintainer>
-		<release date="2026-11-27" version="1.0.0.1" md5="10505e67c2d40458667850bdd23c2fd9">
-			<package>https://github.com/SNatangelo/ojs-mobile-dashboard/releases/download/v1.0.0.1/mobileDashboard-1.0.0.1.tar.gz</package>
+		<release date="2026-12-11" version="1.0.1.0" md5="351a9499180946bda0adf8d7dd98c6e3">
+			<package>https://github.com/SNatangelo/ojs-mobile-dashboard/releases/download/v1.0.1.0/mobileDashboard-1.0.1.0.tar.gz</package>
 			<compatibility application="ojs2">
 				<version>3.5.0.6</version>
 			</compatibility>
-			<description locale="en">Initial Gallery release for OJS 3.5.0-6; maintenance packaging and documentation update.</description>
-			<description locale="en_US">Initial Gallery release for OJS 3.5.0-6; maintenance packaging and documentation update.</description>
+			<description locale="en">Initial Gallery release for OJS 3.5.0-6; improved mobile list pagination, workflow side panels and Review Discussions layout.</description>
+			<description locale="en_US">Initial Gallery release for OJS 3.5.0-6; improved mobile list pagination, workflow side panels and Review Discussions layout.</description>
 		</release>
 	</plugin>
 </plugins>
