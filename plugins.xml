@@ -13401,4 +13401,114 @@ the registration of DOIs with mEDRA.</p>]]></description>
 			<description locale="en_US">OJS 3.4 release.</description>
 		</release>
 	</plugin>
+	<plugin category="pubIds" product="simplearkpubid">
+		<name locale="en">Simple ARK (PubID)</name>
+		<name locale="en_US">Simple ARK (PubID)</name>
+		<name locale="es">Simple ARK (PubID)</name>
+		<name locale="es_ES">Simple ARK (PubID)</name>
+		<name locale="pt_BR">Simple ARK (PubID)</name>
+		<name locale="pt">Simple ARK (PubID)</name>
+		<name locale="pt_PT">Simple ARK (PubID)</name>
+		<name locale="fr">Simple ARK (PubID)</name>
+		<name locale="fr_FR">Simple ARK (PubID)</name>
+		<homepage>https://github.com/realidadehistoria/simpleark</homepage>
+		<summary locale="en">Minting, management and resolution of ARK persistent identifiers.</summary>
+		<summary locale="en_US">Minting, management and resolution of ARK persistent identifiers.</summary>
+		<summary locale="es">Acuñación, gestión y resolución de identificadores persistentes ARK.</summary>
+		<summary locale="es_ES">Acuñación, gestión y resolución de identificadores persistentes ARK.</summary>
+		<summary locale="pt_BR">Cunhagem, gestão e resolução de identificadores persistentes ARK.</summary>
+		<summary locale="pt">Cunhagem, gestão e resolução de identificadores persistentes ARK.</summary>
+		<summary locale="pt_PT">Cunhagem, gestão e resolução de identificadores persistentes ARK.</summary>
+		<summary locale="fr">Création, gestion et résolution des identifiants pérennes ARK.</summary>
+		<summary locale="fr_FR">Création, gestion et résolution des identifiants pérennes ARK.</summary>
+		<description locale="en">Simple ARK (PubID) enables academic publishing institutions to mint, manage, bind and resolve ARK persistent identifiers directly within OJS, OMP and OPS. The plugin promotes institutional autonomy and facilitates the adoption of ARK identifiers without dependence on an external service provider.</description>
+		<description locale="en_US">Simple ARK (PubID) enables academic publishing institutions to mint, manage, bind and resolve ARK persistent identifiers directly within OJS, OMP and OPS. The plugin promotes institutional autonomy and facilitates the adoption of ARK identifiers without dependence on an external service provider.</description>
+		<description locale="es">Simple ARK (PubID) permite a las instituciones de publicación académica acuñar, gestionar, vincular y resolver identificadores persistentes ARK directamente desde OJS, OMP y OPS. El plugin promueve la autonomía institucional y facilita la adopción de identificadores ARK sin depender de un proveedor externo de servicios.</description>
+		<description locale="es_ES">Simple ARK (PubID) permite a las instituciones de publicación académica acuñar, gestionar, vincular y resolver identificadores persistentes ARK directamente desde OJS, OMP y OPS. El plugin promueve la autonomía institucional y facilita la adopción de identificadores ARK sin depender de un proveedor externo de servicios.</description>
+		<description locale="pt_BR">Simple ARK (PubID) permite que instituições de publicação acadêmica realizem a cunhagem, a gestão, a vinculação e a resolução de identificadores persistentes ARK diretamente no OJS, OMP e OPS. O plugin promove a autonomia institucional e facilita a adoção de identificadores ARK sem depender de um provedor externo de serviços.</description>
+		<description locale="pt">Simple ARK (PubID) permite que instituições de publicação acadêmica realizem a cunhagem, a gestão, a vinculação e a resolução de identificadores persistentes ARK diretamente no OJS, OMP e OPS. O plugin promove a autonomia institucional e facilita a adoção de identificadores ARK sem depender de um provedor externo de serviços.</description>
+		<description locale="pt_PT">Simple ARK (PubID) permite que instituições de publicação acadêmica realizem a cunhagem, a gestão, a vinculação e a resolução de identificadores persistentes ARK diretamente no OJS, OMP e OPS. O plugin promove a autonomia institucional e facilita a adoção de identificadores ARK sem depender de um provedor externo de serviços.</description>
+		<description locale="fr">Simple ARK (PubID) permet aux institutions d'édition scientifique de créer, de gérer, d'associer et de résoudre des identifiants pérennes ARK directement dans OJS, OMP et OPS. Le plugin favorise l'autonomie institutionnelle et facilite l'adoption des identifiants ARK sans dépendre d'un prestataire de services externe.</description>
+		<description locale="fr_FR">Simple ARK (PubID) permet aux institutions d'édition scientifique de créer, de gérer, d'associer et de résoudre des identifiants pérennes ARK directement dans OJS, OMP et OPS. Le plugin favorise l'autonomie institutionnelle et facilite l'adoption des identifiants ARK sans dépendre d'un prestataire de services externe.</description>
+		<maintainer>
+			<name>Ismael Cáceres-Correa</name>
+			<institution>Realidad e Historia</institution>
+			<email>sociedad@realidadehistoria.cl</email>
+		</maintainer>
+		<release date="2026-12-13" version="1.0.0.3" md5="5898c89859701357c212fe007788f3b5">
+			<package>https://github.com/realidadehistoria/simpleark/releases/download/ojs-3.3-v1.0.0.3/ojs-3.3-simplearkpubid.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>~3.3.0.0</version>
+			</compatibility>
+			<description locale="en">Release for OJS 3.3.x.</description>
+			<description locale="en_US">Release for OJS 3.3.x.</description>
+			<description locale="es">Versión para OJS 3.3.x.</description>
+			<description locale="es_ES">Versión para OJS 3.3.x.</description>
+			<description locale="pt_BR">Versão para OJS 3.3.x.</description>
+			<description locale="pt">Versão para OJS 3.3.x.</description>
+			<description locale="pt_PT">Versão para OJS 3.3.x.</description>
+			<description locale="fr">Version pour OJS 3.3.x.</description>
+			<description locale="fr_FR">Version pour OJS 3.3.x.</description>
+		</release>
+		<release date="2026-12-13" version="1.1.0.0" md5="3eee1bd13fd062f235310578568f9710">
+			<package>https://github.com/realidadehistoria/simpleark/releases/download/ojs-3.4-v1.1.0.0/ojs-3.4-simplearkpubid.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>~3.4.0.0</version>
+			</compatibility>
+			<description locale="en">Release for OJS 3.4.x.</description>
+			<description locale="en_US">Release for OJS 3.4.x.</description>
+			<description locale="es">Versión para OJS 3.4.x.</description>
+			<description locale="es_ES">Versión para OJS 3.4.x.</description>
+			<description locale="pt_BR">Versão para OJS 3.4.x.</description>
+			<description locale="pt">Versão para OJS 3.4.x.</description>
+			<description locale="pt_PT">Versão para OJS 3.4.x.</description>
+			<description locale="fr">Version pour OJS 3.4.x.</description>
+			<description locale="fr_FR">Version pour OJS 3.4.x.</description>
+		</release>
+		<release date="2026-12-13" version="2.0.0.0" md5="86b5e2886f72edd22926a58360e5ba95">
+			<package>https://github.com/realidadehistoria/simpleark/releases/download/ojs-3.5-v2.0.0.0/ojs-3.5-simplearkpubid.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>~3.5.0.0</version>
+			</compatibility>
+			<description locale="en">Release for OJS 3.5.x.</description>
+			<description locale="en_US">Release for OJS 3.5.x.</description>
+			<description locale="es">Versión para OJS 3.5.x.</description>
+			<description locale="es_ES">Versión para OJS 3.5.x.</description>
+			<description locale="pt_BR">Versão para OJS 3.5.x.</description>
+			<description locale="pt">Versão para OJS 3.5.x.</description>
+			<description locale="pt_PT">Versão para OJS 3.5.x.</description>
+			<description locale="fr">Version pour OJS 3.5.x.</description>
+			<description locale="fr_FR">Version pour OJS 3.5.x.</description>
+		</release>
+		<release date="2026-12-13" version="2.0.0.0" md5="bb380bd44405bcd87d8365d8a2878c1a">
+			<package>https://github.com/realidadehistoria/simpleark/releases/download/omp-3.5-v2.0.0.0/omp-3.5-simplearkpubid.tar.gz</package>
+			<compatibility application="omp">
+				<version>~3.5.0.0</version>
+			</compatibility>
+			<description locale="en">Release for OMP 3.5.x.</description>
+			<description locale="en_US">Release for OMP 3.5.x.</description>
+			<description locale="es">Versión para OMP 3.5.x.</description>
+			<description locale="es_ES">Versión para OMP 3.5.x.</description>
+			<description locale="pt_BR">Versão para OMP 3.5.x.</description>
+			<description locale="pt">Versão para OMP 3.5.x.</description>
+			<description locale="pt_PT">Versão para OMP 3.5.x.</description>
+			<description locale="fr">Version pour OMP 3.5.x.</description>
+			<description locale="fr_FR">Version pour OMP 3.5.x.</description>
+		</release>
+		<release date="2026-12-13" version="2.0.0.0" md5="5da646cb114c7863ba3526f0cc14e280">
+			<package>https://github.com/realidadehistoria/simpleark/releases/download/ops-3.5-v2.0.0.0/ops-3.5-simplearkpubid.tar.gz</package>
+			<compatibility application="ops">
+				<version>~3.5.0.0</version>
+			</compatibility>
+			<description locale="en">Release for OPS 3.5.x.</description>
+			<description locale="en_US">Release for OPS 3.5.x.</description>
+			<description locale="es">Versión para OPS 3.5.x.</description>
+			<description locale="es_ES">Versión para OPS 3.5.x.</description>
+			<description locale="pt_BR">Versão para OPS 3.5.x.</description>
+			<description locale="pt">Versão para OPS 3.5.x.</description>
+			<description locale="pt_PT">Versão para OPS 3.5.x.</description>
+			<description locale="fr">Version pour OPS 3.5.x.</description>
+			<description locale="fr_FR">Version pour OPS 3.5.x.</description>
+		</release>
+	</plugin>
 </plugins>
