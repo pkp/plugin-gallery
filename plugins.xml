@@ -13409,4 +13409,31 @@ the registration of DOIs with mEDRA.</p>]]></description>
 			<description locale="en_US">OJS 3.4 release.</description>
 		</release>
 	</plugin>
+	<plugin category="generic" product="ojsoneTwoFactor">
+		<name locale="en">OJS One · Two-Step Verification</name>
+		<name locale="es">OJS One · Verificación en dos pasos</name>
+		<name locale="pt_BR">OJS One · Verificação em duas etapas</name>
+		<homepage>https://github.com/ojsone/ojsone-two-factor</homepage>
+		<summary locale="en">Asks for a code from an authenticator app (TOTP) after the password, for the roles the site administrator chooses.</summary>
+		<summary locale="es">Pide un código de una aplicación de autenticación (TOTP) después de la contraseña, para los roles que elija el administrador del sitio.</summary>
+		<summary locale="pt_BR">Pede um código de um aplicativo autenticador (TOTP) depois da senha, para os papéis que o administrador do site escolher.</summary>
+		<description locale="en"><![CDATA[<p>Adds two-step verification to the OJS sign-in. Users scan a QR code with an authenticator app and confirm each sign-in with a six-digit code or a single-use backup code. The site administrator chooses which roles must use it; it is optional for everyone else. Includes trusted browsers, a lock after five wrong codes with a notice by email, and reset by an administrator. It applies to every journal in the installation.</p>]]></description>
+		<description locale="es"><![CDATA[<p>Agrega la verificación en dos pasos al inicio de sesión de OJS. El usuario escanea un código QR con una aplicación de autenticación y confirma cada ingreso con un código de seis dígitos o un código de respaldo de un solo uso. El administrador del sitio elige qué roles deben usarla; para el resto es opcional. Incluye navegadores de confianza, bloqueo tras cinco códigos incorrectos con aviso por correo y restablecimiento por un administrador. Se aplica a todas las revistas de la instalación.</p>]]></description>
+		<description locale="pt_BR"><![CDATA[<p>Adiciona a verificação em duas etapas ao login do OJS. O usuário escaneia um código QR com um aplicativo autenticador e confirma cada acesso com um código de seis dígitos ou um código de backup de uso único. O administrador do site escolhe quais papéis devem usá-la; para os demais é opcional. Inclui navegadores confiáveis, bloqueio após cinco códigos incorretos com aviso por e-mail e redefinição por um administrador. Aplica-se a todas as revistas da instalação.</p>]]></description>
+		<maintainer>
+			<name>Oscar Sandoval Carlos</name>
+			<institution>OJS One</institution>
+			<email>oscar@ojsone.com</email>
+		</maintainer>
+		<release date="2026-12-15" version="1.1.2.0" md5="de1638edaeadc4b88e49c6518ad7a2db">
+			<package>https://github.com/ojsone/ojsone-two-factor/releases/download/v1.1.2/ojsoneTwoFactor-1.1.2.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>3.4.0.10</version>
+				<version>3.4.0.11</version>
+				<version>3.4.0.12</version>
+				<version>3.4.0.13</version>
+			</compatibility>
+			<description locale="en">First release in the Plugin Gallery.</description>
+		</release>
+	</plugin>
 </plugins>
