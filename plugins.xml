@@ -4238,6 +4238,14 @@
 			<certification type="official"/>
 			<description>Bugfix release for OJS 3.5.0-4</description>
 		</release>
+		<release date="2026-12-11" version="1.1.3.3" md5="c19a86c33f97d23b72928682a2c55688">
+			<package>https://github.com/pkp/healthSciences/releases/download/v1_1_3-3/healthSciences-v1_1_3-3.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>~3.5.0.4</version>
+			</compatibility>
+			<certification type="official"/>
+			<description>Bugfix release for OJS 3.5.0-4</description>
+		</release>
 	</plugin>
 	<plugin category="themes" product="defaultManuscript">
 		<name locale="en">Manuscript (Default child theme)</name>
