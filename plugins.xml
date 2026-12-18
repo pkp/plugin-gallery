@@ -6768,6 +6768,35 @@
 			<description>Release of the Better Password plugin for OJS/OMP/OPS 3.5</description>
 		</release>
 	</plugin>
+	<plugin category="generic" product="classicUserEditor">
+		<name locale="en">Classic User Editor</name>
+		<name locale="en_US">Classic User Editor</name>
+		<name locale="pt_BR">Edição Clássica de Usuários</name>
+		<homepage>https://github.com/OJSBR/classicUserEditor</homepage>
+		<summary locale="en">Adds the classic user grid of earlier versions to Users &amp; Roles, so that managers and administrators can edit names, emails and roles directly, alongside the 3.5 invitations.</summary>
+		<summary locale="en_US">Adds the classic user grid of earlier versions to Users &amp; Roles, so that managers and administrators can edit names, emails and roles directly, alongside the 3.5 invitations.</summary>
+		<summary locale="pt_BR">Acrescenta a Usuários e Papéis a grade clássica de usuários das versões anteriores, para que gerentes e administradores editem nomes, e-mails e papéis diretamente, ao lado dos convites do 3.5.</summary>
+		<description locale="en"><![CDATA[<p>In OJS and OMP 3.5 users are managed through invitations: to change the name, email or roles of an account, the manager sends an invitation and the person has to accept it. This plugin adds a tab "Edit users (classic)" to Settings &gt; Users &amp; Roles with the user grid and forms of earlier versions, which still ship with pkp-lib 3.5. Managers and administrators edit given name, family name, email and roles directly, and can disable, remove, email and merge accounts. The invitation manager stays in the Users tab and remains the way to add someone new or to ask the person to confirm.</p><p>In the forms, "Appear on Masthead" lists only the roles shown on the Editorial Team page, each one only while its role is checked, as the invitations ask about the masthead only for the role being given; the roles left out keep what the core form would save. Invitations collect the consent the GDPR asks for, so the plugin is meant for journals and presses that are not subject to it. The core grid handler is reused through LoadComponentHandler; no core file or template is replaced, no script is added and nothing is stored by the plugin.</p>]]></description>
+		<description locale="en_US"><![CDATA[<p>In OJS and OMP 3.5 users are managed through invitations: to change the name, email or roles of an account, the manager sends an invitation and the person has to accept it. This plugin adds a tab "Edit users (classic)" to Settings &gt; Users &amp; Roles with the user grid and forms of earlier versions, which still ship with pkp-lib 3.5. Managers and administrators edit given name, family name, email and roles directly, and can disable, remove, email and merge accounts. The invitation manager stays in the Users tab and remains the way to add someone new or to ask the person to confirm.</p><p>In the forms, "Appear on Masthead" lists only the roles shown on the Editorial Team page, each one only while its role is checked, as the invitations ask about the masthead only for the role being given; the roles left out keep what the core form would save. Invitations collect the consent the GDPR asks for, so the plugin is meant for journals and presses that are not subject to it. The core grid handler is reused through LoadComponentHandler; no core file or template is replaced, no script is added and nothing is stored by the plugin.</p>]]></description>
+		<description locale="pt_BR"><![CDATA[<p>No OJS e no OMP 3.5 os usuários são gerenciados por convites: para mudar o nome, o e-mail ou os papéis de uma conta, o gerente envia um convite e a pessoa precisa aceitar. Este plugin acrescenta a aba "Editar usuários (clássico)" em Configurações &gt; Usuários e Papéis, com a grade e os formulários de usuário das versões anteriores, que continuam no pkp-lib 3.5. Gerentes e administradores editam nome, sobrenome, e-mail e papéis diretamente, e podem desabilitar, remover, enviar e-mail e mesclar contas. O gerenciador de convites continua na aba Usuários e segue sendo o caminho para incluir alguém novo ou pedir a confirmação da pessoa.</p><p>Nos formulários, "Aparecer no expediente" lista só os papéis que aparecem na página Equipe Editorial, cada um só enquanto o seu papel está marcado, como os convites perguntam sobre o expediente só para o papel que está sendo dado; os papéis que ficam de fora mantêm o que o formulário do núcleo gravaria. Os convites colhem o consentimento que o GDPR exige, por isso o plugin é voltado a revistas e editoras que não estão sujeitas a ele. O controlador da grade do núcleo é reaproveitado pelo LoadComponentHandler; nenhum arquivo ou template do núcleo é substituído, nenhum script é acrescentado e o plugin não grava nada.</p>]]></description>
+		<maintainer>
+			<name>OJSBR</name>
+			<institution>STNT Tecnologia da Informação LTDA</institution>
+			<email>support@ojsbr.com</email>
+		</maintainer>
+		<release date="2026-12-18" version="5.1.2.0" md5="4e5798ac65e302023446511177395939">
+			<package>https://github.com/OJSBR/classicUserEditor/releases/download/5.1.2.0/classicUserEditor-5.1.2.0.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>~3.5.0.5</version>
+			</compatibility>
+			<compatibility application="omp">
+				<version>~3.5.0.7</version>
+			</compatibility>
+			<certification type="reviewed"/>
+			<description locale="en">OJS and OMP 3.5 release (OJS 3.5.0.5 or later, OMP 3.5.0.7 or later).</description>
+			<description locale="en_US">OJS and OMP 3.5 release (OJS 3.5.0.5 or later, OMP 3.5.0.7 or later).</description>
+		</release>
+	</plugin>
 	<plugin category="generic" product="sitesearch">
 		<name locale="en">Sitesearch</name>
 		<name locale="en_US">Sitesearch</name>
