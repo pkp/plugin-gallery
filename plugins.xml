@@ -7998,6 +7998,35 @@
 			<description>First plugin gallery release for OJS 3.5. Includes the "Show all announcements" link and the fixed settings form; removes a dead index.php left over from the port.</description>
 		</release>
 	</plugin>
+	<plugin category="generic" product="submissionNewTab">
+		<name locale="en">Open Submissions in a New Tab</name>
+		<name locale="en_US">Open Submissions in a New Tab</name>
+		<name locale="pt_BR">Abrir submissões em nova aba</name>
+		<homepage>https://github.com/OJSBR/submissionNewTab</homepage>
+		<summary locale="en">Lets each submission of the dashboard lists be opened in a new browser tab, as the submission lists allowed up to 3.4.</summary>
+		<summary locale="en_US">Lets each submission of the dashboard lists be opened in a new browser tab, as the submission lists allowed up to 3.4.</summary>
+		<summary locale="pt_BR">Permite abrir cada submissão das listas do painel numa nova aba do navegador, como as listas de submissões permitiam até o 3.4.</summary>
+		<description locale="en"><![CDATA[<p>In 3.5 the dashboard lists open a submission in a side panel through a button, so editors can no longer open several submissions in browser tabs. The dashboard already opens the submission given in its address (<code>workflowSubmissionId</code>, the address used by the core emails), so the plugin only adds real links to that address: the submission ID becomes a link, a "new tab" icon appears next to "View", and Ctrl/Cmd, Shift or middle click on "View" opens the submission in a new tab. A plain click keeps opening the side panel. A submission not yet completed links to the submission wizard, as its own button does.</p><p>One package for OJS and OMP 3.5. It only loads a small script and style sheet on the dashboard pages; no core template is replaced and nothing is stored by the plugin.</p>]]></description>
+		<description locale="en_US"><![CDATA[<p>In 3.5 the dashboard lists open a submission in a side panel through a button, so editors can no longer open several submissions in browser tabs. The dashboard already opens the submission given in its address (<code>workflowSubmissionId</code>, the address used by the core emails), so the plugin only adds real links to that address: the submission ID becomes a link, a "new tab" icon appears next to "View", and Ctrl/Cmd, Shift or middle click on "View" opens the submission in a new tab. A plain click keeps opening the side panel. A submission not yet completed links to the submission wizard, as its own button does.</p><p>One package for OJS and OMP 3.5. It only loads a small script and style sheet on the dashboard pages; no core template is replaced and nothing is stored by the plugin.</p>]]></description>
+		<description locale="pt_BR"><![CDATA[<p>No 3.5, as listas do painel abrem a submissão num painel lateral por meio de um botão, e os editores não conseguem mais abrir várias submissões em abas do navegador. O próprio painel já abre a submissão indicada no endereço (<code>workflowSubmissionId</code>, o endereço usado pelos e-mails do núcleo), então o plugin só acrescenta links de verdade para esse endereço: o ID da submissão vira link, um ícone de nova aba aparece ao lado de "Visualizar", e Ctrl/Cmd, Shift ou o botão do meio do mouse em "Visualizar" abrem a submissão numa nova aba. O clique normal continua abrindo o painel lateral. Uma submissão ainda não concluída leva ao assistente de submissão, como o próprio botão dela.</p><p>Um pacote só para OJS e OMP 3.5. Ele apenas carrega um pequeno script e uma folha de estilo nas páginas do painel; nenhum template do núcleo é substituído e o plugin não grava nada.</p>]]></description>
+		<maintainer>
+			<name>OJSBR</name>
+			<institution>STNT Tecnologia da Informação LTDA</institution>
+			<email>support@ojsbr.com</email>
+		</maintainer>
+		<release date="2026-12-21" version="5.0.0.0" md5="bd1cfb459956e756d51d663c21b19ef4">
+			<package>https://github.com/OJSBR/submissionNewTab/releases/download/5.0.0.0/submissionNewTab-5.0.0.0.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>~3.5.0.0</version>
+			</compatibility>
+			<compatibility application="omp">
+				<version>~3.5.0.0</version>
+			</compatibility>
+			<certification type="reviewed"/>
+			<description locale="en">OJS and OMP 3.5 release.</description>
+			<description locale="en_US">OJS and OMP 3.5 release.</description>
+		</release>
+	</plugin>
 	<plugin category="gateways" product="swordServer">
 		<name locale="en">Sword Server Plugin</name>
 		<name locale="en_US">Sword Server Plugin</name>
