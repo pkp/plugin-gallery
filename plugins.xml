@@ -20,7 +20,7 @@
 			<institution>iranojs.ir</institution>
 			<email>info@iranojs.ir</email>
 	    </maintainer>
-	    <release date="2026-12-21" version="1.0.0.0" md5="sha256:1b9bd6dc9d62bc8c656ffd0924f549a1eaa0bec7ffc7c1304a370a0f3b6e3aa8">
+	    <release date="2026-12-21" version="1.0.0.0" md5="sha256:e1578d814f68fd8d89245b92db7ab8ce6758ce066c89b95a37180f969b8576f9">
 	        <package>https://github.com/mey3am1991/ojs_country_filter/releases/download/v1_0_0-0/countryFilter-1.0.0.0.tar.gz</package>
 	        <compatibility application="ojs3">
 	            <version>3.4.0.0</version>
