@@ -1,6 +1,34 @@
 <?xml version="1.0"?>
 <plugins xmlns="http://pkp.sfu.ca" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://pkp.sfu.ca plugins.xsd">
 
+	<plugin category="generic" product="countryFilter">
+	    <name locale="en">Country Registration Filter</name>
+	    <name locale="en_US">Country Registration Filter</name>
+	    <homepage>https://github.com/mey3am1991/ojs_country_filter</homepage>
+	    <summary locale="en">Blocks user registration from specified countries based on ISO country codes.</summary>
+	    <summary locale="en_US">Blocks user registration from specified countries based on ISO country codes.</summary>
+	    <description locale="en"><![CDATA[
+	        <p>This plugin allows journal managers to define a list of ISO 3166-1 alpha-2 country codes from which users are not allowed to register.</p>
+	        <p>When a user attempts to register with a country code that is on the blocked list, the registration is rejected with an error message.</p>
+	    ]]></description>
+	    <description locale="en_US"><![CDATA[
+	        <p>This plugin allows journal managers to define a list of ISO 3166-1 alpha-2 country codes from which users are not allowed to register.</p>
+	        <p>When a user attempts to register with a country code that is on the blocked list, the registration is rejected with an error message.</p>
+	    ]]></description>
+	    <maintainer>
+	        <name>Meysam Mohammadi</name>
+			<institution>iranojs.ir</institution>
+			<email>info@iranojs.ir</email>
+	    </maintainer>
+	    <release date="2026-12-21" version="1.0.0.0" md5="sha256:e1578d814f68fd8d89245b92db7ab8ce6758ce066c89b95a37180f969b8576f9">
+	        <package>https://github.com/mey3am1991/ojs_country_filter/releases/download/v1_0_0-0/countryFilter-1.0.0.0.tar.gz</package>
+	        <compatibility application="ojs3">
+	            <version>3.4.0.0</version>
+	            <version>3.4.0.1</version>
+	        </compatibility>
+	        <description>Initial release.</description>
+	    </release>
+	</plugin>
 	<plugin category="generic" product="iiifViewer">
 		<name locale="en_US">IIIF Viewer</name>
 		<homepage>https://github.com/ub-unibe-ch/iiifViewer</homepage>
