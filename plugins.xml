@@ -1235,6 +1235,19 @@
 			<description locale="es">Optimiza la generación del historial con una ejecución casi 90% más rápida. Corrige errores que afectaban a autores sin correo electrónico y envíos duplicados en el historial.</description>
 			<description locale="pt_BR">Otimiza a geração do histórico com execução quase 90% mais rápida. Corrige bugs que afetavam autores sem e-mail e submissões duplicadas no histórico.</description>
 		</release>
+		<release date="2026-11-09" version="2.0.4.1" md5="1c9569f9a7f710419c521ab27a93947a">
+			<package>https://github.com/lepidus/authorsHistory/releases/download/v2.0.4.1/authorsHistory.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>~3.4.0.0</version>
+			</compatibility>
+			<compatibility application="ops">
+				<version>~3.4.0.0</version>
+			</compatibility>
+			<certification type="reviewed"/>
+			<description locale="en">Security fix: the Authors History tab is now shown only to site administrators, managers and section editors (moderators in OPS), no longer to authors.</description>
+			<description locale="es">Corrección de seguridad: la pestaña Historial de autores ahora solo se muestra a administradores del sitio, gestores y editores de sección (moderadores en OPS), y ya no a los autores.</description>
+			<description locale="pt_BR">Correção de segurança: a aba Histórico de autores agora é exibida somente para administradores do site, gerentes e editores de seção (moderadores no OPS), e não mais para autores.</description>
+		</release>
 		<release date="2025-12-17" version="1.1.4.1" md5="e3c2e77fd99963ca90b70809f1825c4b">
 			<package>https://github.com/lepidus/authorsHistory/releases/download/v1.1.4.1/authorsHistory.tar.gz</package>
 			<compatibility application="ojs2">
@@ -1269,6 +1282,41 @@
 			<description locale="en_US">Fixes "division by zero" error that occurred in certain scenarios.</description>
 			<description locale="es_ES">Corrige el error "division by zero" que ocurría en ciertos escenarios.</description>
 			<description locale="pt_BR">Corrige erro "division by zero" que ocorria em certos cenários.</description>
+		</release>
+		<release date="2026-11-09" version="1.1.4.2" md5="b6e9269c4359f0926b90d7382fbb72dd">
+			<package>https://github.com/lepidus/authorsHistory/releases/download/v1.1.4.2/authorsHistory.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>3.3.0.0</version>
+				<version>3.3.0.1</version>
+				<version>3.3.0.2</version>
+				<version>3.3.0.3</version>
+				<version>3.3.0.4</version>
+				<version>3.3.0.5</version>
+				<version>3.3.0.6</version>
+				<version>3.3.0.7</version>
+				<version>3.3.0.8</version>
+				<version>3.3.0.9</version>
+				<version>3.3.0.10</version>
+				<version>~3.3.0.0</version>
+			</compatibility>
+			<compatibility application="ops">
+				<version>3.3.0.0</version>
+				<version>3.3.0.1</version>
+				<version>3.3.0.2</version>
+				<version>3.3.0.3</version>
+				<version>3.3.0.4</version>
+				<version>3.3.0.5</version>
+				<version>3.3.0.6</version>
+				<version>3.3.0.7</version>
+				<version>3.3.0.8</version>
+				<version>3.3.0.9</version>
+				<version>3.3.0.10</version>
+				<version>~3.3.0.0</version>
+			</compatibility>
+			<certification type="reviewed"/>
+			<description locale="en_US">Security fix: the Authors History tab is now shown only to site administrators, managers and section editors (moderators in OPS), no longer to authors.</description>
+			<description locale="es_ES">Corrección de seguridad: la pestaña Historial de autores ahora solo se muestra a administradores del sitio, gestores y editores de sección (moderadores en OPS), y ya no a los autores.</description>
+			<description locale="pt_BR">Correção de segurança: a aba Histórico de autores agora é exibida somente para administradores do site, gerentes e editores de seção (moderadores no OPS), e não mais para autores.</description>
 		</release>
 		<release date="2026-10-01" version="3.0.0.2" md5="1589c94008eed67185e6c21ae135e4b6">
 			<package>https://github.com/lepidus/authorsHistory/releases/download/v3.0.0.2/authorsHistory.tar.gz</package>
@@ -1484,6 +1532,16 @@
 			<description locale="es">Mejora el algoritmo de detección y corrige problemas con el estilo del título y la detección de comillas.</description>
 			<description locale="pt_BR">Melhora o algoritmo de detecção e corrige problemas com estilo de título e detecção de aspas.</description>
 		</release>
+		<release date="2026-11-09" version="2.2.9.4" md5="6aed65a78011f0c5ad0b20c05d59a668">
+			<package>https://github.com/lepidus/contentAnalysis/releases/download/v2.2.9.4/contentAnalysis.tar.gz</package>
+			<compatibility application="ops">
+				<version>~3.4.0.0</version>
+			</compatibility>
+			<certification type="reviewed"/>
+			<description locale="en">Security fixes: the English title is now displayed safely in the Document verification tab, and only users with access to a submission can change its research ethics and document type answers.</description>
+			<description locale="es">Correcciones de seguridad: el título en inglés ahora se muestra de forma segura en la pestaña Verificación del documento, y solo los usuarios con acceso a un envío pueden cambiar sus respuestas sobre ética de la investigación y tipo de documento.</description>
+			<description locale="pt_BR">Correções de segurança: o título em inglês agora é exibido com segurança na aba Verificação do documento, e somente usuários com acesso à submissão podem alterar as respostas sobre ética em pesquisa e tipo de documento.</description>
+		</release>
 		<release date="2025-02-20" version="1.6.0.0" md5="e0790924caa13bd2f1bb17f8a0e66499">
 			<package>https://github.com/lepidus/contentAnalysis/releases/download/v1.6.0/contentAnalysis.tar.gz</package>
 			<compatibility application="ops">
@@ -1504,6 +1562,37 @@
 			<description locale="en_US">This release adds the checking for data availability statement presence in the document.</description>
 			<description locale="es_ES">Esta versión agrega la verificación de la presencia de la declaración de disponibilidad de datos en el documento.</description>
 			<description locale="pt_BR">Esta versão adiciona a verificação da presença da declaração de disponibilidade de dados no documento.</description>
+		</release>
+		<release date="2026-11-09" version="1.6.0.1" md5="b554d8fa2c1cc42b96846b7d451f5c98">
+			<package>https://github.com/lepidus/contentAnalysis/releases/download/v1.6.0.1/contentAnalysis.tar.gz</package>
+			<compatibility application="ops">
+				<version>3.3.0.0</version>
+				<version>3.3.0.1</version>
+				<version>3.3.0.2</version>
+				<version>3.3.0.3</version>
+				<version>3.3.0.4</version>
+				<version>3.3.0.5</version>
+				<version>3.3.0.6</version>
+				<version>3.3.0.7</version>
+				<version>3.3.0.8</version>
+				<version>3.3.0.9</version>
+				<version>3.3.0.10</version>
+				<version>~3.3.0.0</version>
+			</compatibility>
+			<certification type="reviewed"/>
+			<description locale="en_US">Security fixes: the English title is now displayed safely in the Document verification tab, and the document analysis no longer deletes the analyzed galley file.</description>
+			<description locale="es_ES">Correcciones de seguridad: el título en inglés ahora se muestra de forma segura en la pestaña Verificación del documento, y el análisis del documento ya no elimina el archivo de la galerada analizada.</description>
+			<description locale="pt_BR">Correções de segurança: o título em inglês agora é exibido com segurança na aba Verificação do documento, e a análise do documento não exclui mais o arquivo de composição analisado.</description>
+		</release>
+		<release date="2026-11-09" version="3.0.4.4" md5="b9af6148a60ece99ebaff933f810ff2d">
+			<package>https://github.com/lepidus/contentAnalysis/releases/download/v3.0.4.4/contentAnalysis.tar.gz</package>
+			<compatibility application="ops">
+				<version>~3.5.0.0</version>
+			</compatibility>
+			<certification type="reviewed"/>
+			<description locale="en">Adds compatibility with OPS 3.5. Security fixes: the document analysis no longer deletes the analyzed galley file, Document verification data follows the OPS submission access rules, and third-party components were updated.</description>
+			<description locale="es">Añade compatibilidad con OPS 3.5. Correcciones de seguridad: el análisis del documento ya no elimina el archivo de la galerada analizada, los datos de Verificación del documento siguen las reglas de acceso a envíos de OPS y se actualizaron componentes de terceros.</description>
+			<description locale="pt_BR">Adiciona compatibilidade com o OPS 3.5. Correções de segurança: a análise do documento não exclui mais o arquivo de composição analisado, os dados da Verificação do documento seguem as regras de acesso a submissões do OPS e componentes de terceiros foram atualizados.</description>
 		</release>
 	</plugin>
 	<plugin category="generic" product="dataverse">
@@ -1790,6 +1879,23 @@
 			<description locale="es_ES">Esta versión mejora los informes del plugin añadiendo nuevas columnas y opciones de filtrado</description>
 			<description locale="pt_BR">Esta versão melhora o relatório do plugin, adicionando novas colunas e opções de filtragem</description>
 		</release>
+		<release date="2026-12-04" version="2.8.18.5" md5="6b1e6b61e3e543cb33b0a60909cd8d69">
+			<package>https://github.com/lepidus/dataversePlugin/releases/download/v2.8.18.5/dataverse.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>3.3.0.9</version>
+				<version>3.3.0.10</version>
+				<version>~3.3.0.0</version>
+			</compatibility>
+			<compatibility application="ops">
+				<version>3.3.0.9</version>
+				<version>3.3.0.10</version>
+				<version>~3.3.0.0</version>
+			</compatibility>
+			<certification type="reviewed"/>
+			<description locale="en_US">Requires OJS or OPS 3.3.0-9 or later. Security fixes. A dataset can now be associated with only one submission, and accepting or declining a submission publishes or deletes the dataset only when the editor answers Yes. Pages no longer slow down when Dataverse is unavailable, and a deposit that Dataverse refused or could not receive can be made again. Administrators of sites whose Dataverse storage is reached over plain HTTP or on a private network must disable download redirects for that store in Dataverse.</description>
+			<description locale="es_ES">Requiere OJS u OPS 3.3.0-9 o posterior. Correcciones de seguridad. Un conjunto de datos solo puede asociarse a un único envío, y aceptar o rechazar un envío publica o elimina el conjunto de datos solo cuando el editor responde Sí. Las páginas ya no se vuelven lentas cuando Dataverse no está disponible, y un depósito que Dataverse rechazó o no pudo recibir puede realizarse de nuevo. Los administradores de instalaciones cuyo almacenamiento de Dataverse se accede por HTTP simple o en una red privada deben desactivar las redirecciones de descarga de ese almacenamiento en Dataverse.</description>
+			<description locale="pt_BR">Requer OJS ou OPS 3.3.0-9 ou posterior. Correções de segurança. Um conjunto de dados passa a poder ser associado a uma única submissão, e aceitar ou recusar uma submissão publica ou exclui o conjunto de dados apenas quando o editor responde Sim. As páginas deixam de ficar lentas quando o Dataverse está indisponível, e um depósito que o Dataverse recusou ou não conseguiu receber pode ser feito de novo. Administradores de instalações cujo armazenamento do Dataverse é acessado por HTTP simples ou numa rede privada devem desativar o redirecionamento de downloads desse armazenamento no Dataverse.</description>
+		</release>
 		<release date="2026-10-23" version="3.4.6.3" md5="6e8de5060910dfec302309d8d89b18b3">
 			<package>https://github.com/lepidus/dataversePlugin/releases/download/v3.4.6.3/dataverse.tar.gz</package>
 			<compatibility application="ojs2">
@@ -1802,6 +1908,109 @@
 			<description locale="en">Prevents the installer from recording the plugin version as the core version.</description>
 			<description locale="es">Evita que el instalador registre la versión del módulo como versión del núcleo.</description>
 			<description locale="pt_BR">Evita que o instalador registre a versão do plugin como versão do núcleo.</description>
+		</release>
+		<release date="2026-11-18" version="3.4.8.8" md5="ed7996fabb7c0683afba68a07c756d6b">
+			<package>https://github.com/lepidus/dataversePlugin/releases/download/v3.4.8.8/dataverse.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>~3.4.0.0</version>
+				<version>3.4.1.0</version>
+				<version>3.4.1.1</version>
+				<version>3.4.2.0</version>
+				<version>3.4.2.1</version>
+				<version>3.4.2.2</version>
+				<version>3.4.2.3</version>
+				<version>3.4.3.0</version>
+				<version>3.4.4.0</version>
+				<version>3.4.4.1</version>
+				<version>3.4.4.3</version>
+				<version>3.4.5.1</version>
+				<version>3.4.5.2</version>
+				<version>3.4.6.0</version>
+				<version>3.4.6.1</version>
+				<version>3.4.6.2</version>
+				<version>3.4.8.0</version>
+			</compatibility>
+			<compatibility application="ops">
+				<version>~3.4.0.0</version>
+				<version>3.4.1.0</version>
+				<version>3.4.1.1</version>
+				<version>3.4.2.0</version>
+				<version>3.4.2.1</version>
+				<version>3.4.2.2</version>
+				<version>3.4.2.3</version>
+				<version>3.4.3.0</version>
+				<version>3.4.4.0</version>
+				<version>3.4.4.1</version>
+				<version>3.4.4.3</version>
+				<version>3.4.5.1</version>
+				<version>3.4.5.2</version>
+				<version>3.4.6.0</version>
+				<version>3.4.6.1</version>
+				<version>3.4.6.2</version>
+				<version>3.4.8.0</version>
+			</compatibility>
+			<certification type="reviewed"/>
+			<description locale="en">Repairs incorrect core version records, including on sites that upgraded OJS or OPS after the issue occurred. Administrators of affected sites must run php tools/upgrade.php upgrade from the application root after updating the plugin. This release also tracks deposits in a new database table, allows retries when ingest checks fail before an upload is sent, and removes local associations for datasets that no longer exist in Dataverse. Dataverse API timeouts can be adjusted optionally in config.inc.php.</description>
+			<description locale="es">Repara los registros incorrectos de la versión del núcleo, incluso en instalaciones que actualizaron OJS u OPS después de que se produjera el problema. Los administradores de las instalaciones afectadas deben ejecutar php tools/upgrade.php upgrade desde la raíz de la aplicación después de actualizar el módulo. Esta versión también registra los depósitos en una nueva tabla de la base de datos, permite reintentarlos cuando falla la comprobación de la ingestión antes del envío del archivo y elimina las asociaciones locales con conjuntos de datos que ya no existen en Dataverse. Los tiempos de espera de la API de Dataverse se pueden ajustar de forma opcional en config.inc.php.</description>
+			<description locale="pt_BR">Repara registros incorretos da versão do core, inclusive em instalações que atualizaram o OJS ou o OPS após o problema. Administradores das instalações afetadas devem executar php tools/upgrade.php upgrade na raiz da aplicação após atualizar o plugin. Esta versão também registra os depósitos em uma nova tabela do banco de dados, permite novas tentativas quando a verificação do ingest falha antes do envio do arquivo e remove as associações locais com conjuntos de dados que já não existem no Dataverse. Os tempos limite da API do Dataverse podem ser ajustados opcionalmente em config.inc.php.</description>
+		</release>
+		<release date="2026-12-04" version="3.4.8.12" md5="d21a2b0b8ac2210fe71b1b7ea5086b41">
+			<package>https://github.com/lepidus/dataversePlugin/releases/download/v3.4.8.12/dataverse.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>~3.4.0.0</version>
+				<version>3.4.1.0</version>
+				<version>3.4.1.1</version>
+				<version>3.4.2.0</version>
+				<version>3.4.2.1</version>
+				<version>3.4.2.2</version>
+				<version>3.4.2.3</version>
+				<version>3.4.3.0</version>
+				<version>3.4.4.0</version>
+				<version>3.4.4.1</version>
+				<version>3.4.4.3</version>
+				<version>3.4.5.1</version>
+				<version>3.4.5.2</version>
+				<version>3.4.6.0</version>
+				<version>3.4.6.1</version>
+				<version>3.4.6.2</version>
+				<version>3.4.8.0</version>
+			</compatibility>
+			<compatibility application="ops">
+				<version>~3.4.0.0</version>
+				<version>3.4.1.0</version>
+				<version>3.4.1.1</version>
+				<version>3.4.2.0</version>
+				<version>3.4.2.1</version>
+				<version>3.4.2.2</version>
+				<version>3.4.2.3</version>
+				<version>3.4.3.0</version>
+				<version>3.4.4.0</version>
+				<version>3.4.4.1</version>
+				<version>3.4.4.3</version>
+				<version>3.4.5.1</version>
+				<version>3.4.5.2</version>
+				<version>3.4.6.0</version>
+				<version>3.4.6.1</version>
+				<version>3.4.6.2</version>
+				<version>3.4.8.0</version>
+			</compatibility>
+			<certification type="reviewed"/>
+			<description locale="en">Security fixes. A dataset can now be associated with only one submission, and Data statement links open in a new tab. Pages no longer slow down when Dataverse is unavailable, and a deposit that Dataverse refused or could not receive can be made again. Administrators of sites whose Dataverse storage is reached over plain HTTP or on a private network must disable download redirects for that store in Dataverse.</description>
+			<description locale="es">Correcciones de seguridad. Un conjunto de datos solo puede asociarse a un único envío, y los enlaces de la declaración de datos se abren en una nueva pestaña. Las páginas ya no se vuelven lentas cuando Dataverse no está disponible, y un depósito que Dataverse rechazó o no pudo recibir puede realizarse de nuevo. Los administradores de instalaciones cuyo almacenamiento de Dataverse se accede por HTTP simple o en una red privada deben desactivar las redirecciones de descarga de ese almacenamiento en Dataverse.</description>
+			<description locale="pt_BR">Correções de segurança. Um conjunto de dados passa a poder ser associado a uma única submissão, e os links da declaração de dados abrem numa nova aba. As páginas deixam de ficar lentas quando o Dataverse está indisponível, e um depósito que o Dataverse recusou ou não conseguiu receber pode ser feito de novo. Administradores de instalações cujo armazenamento do Dataverse é acessado por HTTP simples ou numa rede privada devem desativar o redirecionamento de downloads desse armazenamento no Dataverse.</description>
+		</release>
+		<release date="2026-12-04" version="4.0.0.9" md5="c10aa29ec27a75a522331374f051396f">
+			<package>https://github.com/lepidus/dataversePlugin/releases/download/v4.0.0.9/dataverse.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>~3.5.0.2</version>
+			</compatibility>
+			<compatibility application="ops">
+				<version>~3.5.0.2</version>
+			</compatibility>
+			<certification type="reviewed"/>
+			<description locale="en">Requires OJS or OPS 3.5.0-2 or later. Security fixes. Associating an existing dataset is restricted to managers and assigned section editors, and a dataset can be associated with only one submission. The Data statement panel saves every statement type, pages no longer slow down when Dataverse is unavailable, and the plugin's email templates can be edited under Settings > Workflow > Emails. Administrators of sites whose Dataverse storage is reached over plain HTTP or on a private network must disable download redirects for that store in Dataverse.</description>
+			<description locale="es">Requiere OJS u OPS 3.5.0-2 o posterior. Correcciones de seguridad. Asociar un conjunto de datos existente queda restringido a gestores y editores de sección asignados, y un conjunto de datos solo puede asociarse a un único envío. El panel de declaración de datos guarda todos los tipos de declaración, las páginas ya no se vuelven lentas cuando Dataverse no está disponible y las plantillas de correo del módulo pueden editarse en Configuración > Flujo de trabajo > Correos electrónicos. Los administradores de instalaciones cuyo almacenamiento de Dataverse se accede por HTTP simple o en una red privada deben desactivar las redirecciones de descarga de ese almacenamiento en Dataverse.</description>
+			<description locale="pt_BR">Requer OJS ou OPS 3.5.0-2 ou posterior. Correções de segurança. Associar um conjunto de dados existente fica restrito a gestores e editores de seção designados, e um conjunto de dados passa a poder ser associado a uma única submissão. O painel de declaração de dados salva todos os tipos de declaração, as páginas deixam de ficar lentas quando o Dataverse está indisponível e os modelos de e-mail do plugin podem ser editados em Configurações > Fluxo de Trabalho > E-mails. Administradores de instalações cujo armazenamento do Dataverse é acessado por HTTP simples ou numa rede privada devem desativar o redirecionamento de downloads desse armazenamento no Dataverse.</description>
 		</release>
 	</plugin>
 	<plugin category="generic" product="piwik">
@@ -2172,18 +2381,18 @@
 	<plugin category="generic" product="funding">
 		<name locale="en">Funding</name>
 		<name locale="en_US">Funding</name>
-		<homepage>https://github.com/ajnyga/funding/</homepage>
+		<homepage>https://github.com/pkp/funding/</homepage>
 		<summary locale="en">Adds submission funding data using the Crossref funders registry.</summary>
 		<summary locale="en_US">Adds submission funding data using the Crossref funders registry.</summary>
 		<description locale="en"><![CDATA[<p>This plugin adds submission funding data using the Crossref funders registry, considers the data in the Crossref and DataCite XML export and displays them on the submission view page.</p>]]></description>
 		<description locale="en_US"><![CDATA[<p>This plugin adds submission funding data using the Crossref funders registry, considers the data in the Crossref and DataCite XML export and displays them on the submission view page.</p>]]></description>
 		<maintainer>
-			<name>Antti-Jussi Nygård</name>
-			<institution/>
-			<email>ajnyga@gmail.com</email>
+			<name>Public Knowledge Project</name>
+			<institution>Public Knowledge Project</institution>
+			<email>pkp.contact@gmail.com</email>
 		</maintainer>
 		<release date="2023-02-17" version="2.1.4.2" md5="e51bad76697fd6746de343a2c4f50414">
-			<package>https://github.com/ajnyga/funding/releases/download/2.1.4.2/funding.tar.gz</package>
+			<package>https://github.com/pkp/funding/releases/download/2.1.4.2/funding.tar.gz</package>
 			<compatibility application="ojs2">
 				<version>3.3.0.1</version>
 				<version>3.3.0.2</version>
@@ -2227,7 +2436,7 @@
 			<description>This release adds support for OPS 3.3.0. It also adds translation for Brazilian Portuguese</description>
 		</release>
 		<release date="2024-12-18" version="3.3.0.4" md5="ce358ebd6db2cf6554f708fc1ce22cc4">
-			<package>https://github.com/ajnyga/funding/releases/download/3.3.0.4/funding.tar.gz</package>
+			<package>https://github.com/pkp/funding/releases/download/3.3.0.4/funding.tar.gz</package>
 			<compatibility application="ojs2">
 				<version>3.3.0.1</version>
 				<version>3.3.0.2</version>
@@ -2271,7 +2480,7 @@
 			<description>Bugfix release for v3.3.</description>
 		</release>
 		<release date="2024-12-18" version="3.4.0.4" md5="eb73d8955d58106b61622a6bf0a8932f">
-			<package>https://github.com/ajnyga/funding/releases/download/3.4.0.4/funding.tar.gz</package>
+			<package>https://github.com/pkp/funding/releases/download/3.4.0.4/funding.tar.gz</package>
 			<compatibility application="ojs2">
 				<version>~3.4.0.0</version>
 			</compatibility>
@@ -2474,6 +2683,20 @@
 		</release>
 		<release date="2025-11-19" version="1.0.5.1" md5="ddfc6f4ac7f8c1ecf590565ce9765a4a">
 			<package>https://github.com/pkp/customHeader/releases/download/v1_0_5-1/customHeader-v1_0_5-1.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>~3.5.0.0</version>
+			</compatibility>
+			<compatibility application="omp">
+				<version>~3.5.0.0</version>
+			</compatibility>
+			<compatibility application="ops">
+				<version>~3.5.0.0</version>
+			</compatibility>
+			<certification type="official" />
+			<description>Bugfix release of the custom header plugin for OJS/OMP/OPS 3.5.0.</description>
+		</release>
+		<release date="2026-11-16" version="1.0.5.2" md5="a82a4310203fb497aea625a0499d64ed">
+			<package>https://github.com/pkp/customHeader/releases/download/v1_0_5-2/customHeader-v1_0_5-2.tar.gz</package>
 			<compatibility application="ojs2">
 				<version>~3.5.0.0</version>
 			</compatibility>
@@ -3462,6 +3685,41 @@
 			<description locale="es_ES">Soluciona problema de eficacia en la recuperación de palabras clave.</description>
 			<description locale="pt_BR">Corrige problema de desempenho na recuperação das palavras-chave.</description>
 		</release>
+		<release date="2026-11-09" version="1.2.1.1" md5="14d4792b0159496cdf68854f066bcfec">
+			<package>https://github.com/lepidus/keywordCloud/releases/download/v1.2.1.1/keywordCloud.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>3.3.0.0</version>
+				<version>3.3.0.1</version>
+				<version>3.3.0.2</version>
+				<version>3.3.0.3</version>
+				<version>3.3.0.4</version>
+				<version>3.3.0.5</version>
+				<version>3.3.0.6</version>
+				<version>3.3.0.7</version>
+				<version>3.3.0.8</version>
+				<version>3.3.0.9</version>
+				<version>3.3.0.10</version>
+				<version>~3.3.0.0</version>
+			</compatibility>
+			<compatibility application="omp">
+				<version>3.3.0.0</version>
+				<version>3.3.0.1</version>
+				<version>3.3.0.2</version>
+				<version>3.3.0.3</version>
+				<version>3.3.0.4</version>
+				<version>3.3.0.5</version>
+				<version>3.3.0.6</version>
+				<version>3.3.0.7</version>
+				<version>3.3.0.8</version>
+				<version>3.3.0.9</version>
+				<version>3.3.0.10</version>
+				<version>~3.3.0.0</version>
+			</compatibility>
+			<certification type="reviewed"/>
+			<description locale="en_US">Security fix: the d3 libraries are now shipped with the plugin instead of being loaded from external websites.</description>
+			<description locale="es_ES">Corrección de seguridad: las bibliotecas d3 ahora se incluyen en el plugin en lugar de cargarse desde sitios web externos.</description>
+			<description locale="pt_BR">Correção de segurança: as bibliotecas d3 agora são distribuídas com o plugin em vez de carregadas de sites externos.</description>
+		</release>
 		<release date="2024-05-23" version="2.1.1.0" md5="b546dd98126a5d199af5d4255d2a3a7f">
 			<package>https://github.com/lepidus/keywordCloud/releases/download/v2.1.1.0/keywordCloud.tar.gz</package>
 			<compatibility application="ojs2">
@@ -3474,6 +3732,19 @@
 			<description locale="en">Fixes performance issue in keywords retrieval.</description>
 			<description locale="es">Soluciona problema de eficacia en la recuperación de palabras clave.</description>
 			<description locale="pt_BR">Corrige problema de desempenho na recuperação das palavras-chave.</description>
+		</release>
+		<release date="2026-11-09" version="2.1.1.1" md5="d47a41f37753c48ab0152bb5f23e4e1d">
+			<package>https://github.com/lepidus/keywordCloud/releases/download/v2.1.1.1/keywordCloud.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>~3.4.0.0</version>
+			</compatibility>
+			<compatibility application="omp">
+				<version>~3.4.0.0</version>
+			</compatibility>
+			<certification type="reviewed"/>
+			<description locale="en">Security fix: the d3 libraries are now shipped with the plugin instead of being loaded from external websites.</description>
+			<description locale="es">Corrección de seguridad: las bibliotecas d3 ahora se incluyen en el plugin en lugar de cargarse desde sitios web externos.</description>
+			<description locale="pt_BR">Correção de segurança: as bibliotecas d3 agora são distribuídas com o plugin em vez de carregadas de sites externos.</description>
 		</release>
 		<release date="2025-11-06" version="3.0.0.0" md5="fbbdbd98efb23bf531dbfe7c734904d2">
 			<package>https://github.com/lepidus/keywordCloud/releases/download/v3.0.0.0/keywordCloud.tar.gz</package>
@@ -3513,6 +3784,19 @@
 			<description locale="en">Fixes keywords loading issue.</description>
 			<description locale="es">Soluciona problema de carga de palabras clave.</description>
 			<description locale="pt_BR">Corrige problema de carregamento das palavras-chave.</description>
+		</release>
+		<release date="2026-11-09" version="3.0.0.3" md5="c7d300d21ae436743d1289b7397a49fd">
+			<package>https://github.com/lepidus/keywordCloud/releases/download/v3.0.0.3/keywordCloud.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>~3.5.0.4</version>
+			</compatibility>
+			<compatibility application="omp">
+				<version>~3.5.0.4</version>
+			</compatibility>
+			<certification type="reviewed"/>
+			<description locale="en">Security fix: the d3 libraries are now shipped with the plugin instead of being loaded from external websites. The cloud again sizes keywords by frequency, and numeric keywords are displayed correctly.</description>
+			<description locale="es">Corrección de seguridad: las bibliotecas d3 ahora se incluyen en el plugin en lugar de cargarse desde sitios web externos. La nube vuelve a dimensionar las palabras clave según su frecuencia, y las palabras clave numéricas se muestran correctamente.</description>
+			<description locale="pt_BR">Correção de segurança: as bibliotecas d3 agora são distribuídas com o plugin em vez de carregadas de sites externos. A nuvem volta a dimensionar as palavras-chave pela frequência, e palavras-chave numéricas são exibidas corretamente.</description>
 		</release>
 	</plugin>
 	<plugin category="themes" product="bootstrap3">
@@ -3604,6 +3888,25 @@
 			<certification type="official" />
 			<description>This release includes entry of reviewer interests, improved links in alert boxes, and minor bugfixes.</description>
 		</release>
+		<release date="2026-12-03" version="3.2.0.7" md5="20e67c8899c87dba8fff559651c902ab">
+			<package>https://github.com/pkp/bootstrap3/releases/download/v3_2_0-7/bootstrap3-v3_2_0-7.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>3.3.0.0</version>
+				<version>3.3.0.1</version>
+				<version>3.3.0.2</version>
+				<version>3.3.0.3</version>
+				<version>3.3.0.4</version>
+				<version>3.3.0.5</version>
+				<version>3.3.0.6</version>
+				<version>3.3.0.7</version>
+				<version>3.3.0.8</version>
+				<version>3.3.0.9</version>
+				<version>3.3.0.10</version>
+				<version>~3.3.0.0</version>
+			</compatibility>
+			<certification type="official" />
+			<description>A security release for OJS 3.3.</description>
+		</release>
 		<release date="2023-04-11" version="3.3.0.0" md5="8b4650bbb1699374913129fafc301057">
 			<package>https://github.com/pkp/bootstrap3/releases/download/v3_3_0-0/bootstrap3-v3_3_0-0.tar.gz</package>
 			<compatibility application="ojs2">
@@ -3644,10 +3947,26 @@
 			<certification type="official" />
 			<description>This releases fixes bugs in citation display, article previews, and date formatting on the article details page.</description>
 		</release>
+		<release date="2026-12-03" version="3.4.0.4" md5="9584bd359ad2043d39138083671d118a">
+			<package>https://github.com/pkp/bootstrap3/releases/download/v3_4_0-4/bootstrap3-v3_4_0-4.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>~3.4.0.0</version>
+			</compatibility>
+			<certification type="official" />
+			<description>A security release for OJS 3.4.</description>
+		</release>
 		<release date="2025-03-12" version="3.5.0.0" md5="d54840d0dbd64ac5c78ec545d6fc39e1">
 			<package>https://github.com/pkp/bootstrap3/releases/download/v3_5_0-0/bootstrap3-v3_5_0-0.tar.gz</package>
 			<compatibility application="ojs2">
-				<version>~3.5.0.0</version>
+				<version>3.5.0.0</version>
+				<version>3.5.0.1</version>
+				<version>3.5.0.2</version>
+				<version>3.5.0.3</version>
+				<version>3.5.0.4</version>
+				<version>3.5.0.5</version>
+				<version>3.5.0.6</version>
+				<version>3.5.0.7</version>
+                <!-- Ends for pkp/pkp-lib#14099 -->
 			</compatibility>
 			<certification type="official" />
 			<description>Compatibility release for OJS 3.5.0-x.</description>
@@ -3655,10 +3974,26 @@
 		<release date="2026-05-21" version="3.5.0.1" md5="add91687708c753a57138afd8f871b70">
 			<package>https://github.com/pkp/bootstrap3/releases/download/v3_5_0-1/bootstrap3-v3_5_0-1.tar.gz</package>
 			<compatibility application="ojs2">
-				<version>~3.5.0.4</version>
+				<version>3.5.0.4</version>
+				<version>3.5.0.5</version>
+				<version>3.5.0.6</version>
+				<version>3.5.0.7</version>
+                <!-- Ends for pkp/pkp-lib#14099 -->
 			</compatibility>
 			<certification type="official" />
 			<description>Compatibility release for OJS 3.5.0-4.</description>
+		</release>
+		<release date="2026-12-03" version="3.5.0.2" md5="31cf3caa1960303f632580f42683b1cc">
+			<package>https://github.com/pkp/bootstrap3/releases/download/v3_5_0-2/bootstrap3-v3_5_0-2.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>3.5.0.4</version>
+				<version>3.5.0.5</version>
+				<version>3.5.0.6</version>
+				<version>3.5.0.7</version>
+                <!-- Ends for pkp/pkp-lib#14099 -->
+			</compatibility>
+			<certification type="official" />
+			<description>Security and bug fix release for OJS 3.5.0-4 and later.</description>
 		</release>
 	</plugin>
 	<plugin category="themes" product="classic">
@@ -3765,7 +4100,15 @@
 		<release date="2025-03-12" version="1.1.3.0" md5="a541c66cf3954e61161bffbe426e9036">
 			<package>https://github.com/pkp/classic/releases/download/v1_1_3-0/classic-v1_1_3-0.tar.gz</package>
 			<compatibility application="ojs2">
-				<version>~3.5.0.0</version>
+				<version>3.5.0.0</version>
+				<version>3.5.0.1</version>
+				<version>3.5.0.2</version>
+				<version>3.5.0.3</version>
+				<version>3.5.0.4</version>
+				<version>3.5.0.5</version>
+				<version>3.5.0.6</version>
+				<version>3.5.0.7</version>
+                <!-- Ends for pkp/pkp-lib#14099 -->
 			</compatibility>
 			<certification type="official"/>
 			<description>Compatibility release for OJS 3.5.0</description>
@@ -3773,7 +4116,15 @@
 		<release date="2025-11-13" version="1.1.3.1" md5="dd638bf2de66f307cda947c441bb2371">
 			<package>https://github.com/pkp/classic/releases/download/v1_1_3-1/classic-v1_1_3-1.tar.gz</package>
 			<compatibility application="ojs2">
-				<version>~3.5.0.0</version>
+				<version>3.5.0.0</version>
+				<version>3.5.0.1</version>
+				<version>3.5.0.2</version>
+				<version>3.5.0.3</version>
+				<version>3.5.0.4</version>
+				<version>3.5.0.5</version>
+				<version>3.5.0.6</version>
+				<version>3.5.0.7</version>
+                <!-- Ends for pkp/pkp-lib#14099 -->
 			</compatibility>
 			<certification type="official"/>
 			<description>Bugfix release for OJS 3.5.0</description>
@@ -3781,10 +4132,26 @@
 		<release date="2026-05-21" version="1.1.3.2" md5="64b5e6843bce874cac2c3539263078bd">
 			<package>https://github.com/pkp/classic/releases/download/v1_1_3-2/classic-v1_1_3-2.tar.gz</package>
 			<compatibility application="ojs2">
-				<version>~3.5.0.4</version>
+				<version>3.5.0.4</version>
+				<version>3.5.0.5</version>
+				<version>3.5.0.6</version>
+				<version>3.5.0.7</version>
+                <!-- Ends for pkp/pkp-lib#14099 -->
 			</compatibility>
 			<certification type="official"/>
 			<description>Bugfix release for OJS 3.5.0-4</description>
+		</release>
+		<release date="2026-12-08" version="1.1.3.3" md5="275a3b9a555dcee01f438ff6b06b371e">
+			<package>https://github.com/pkp/classic/releases/download/v1_1_3-3/classic-v1_1_3-3.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>3.5.0.4</version>
+				<version>3.5.0.5</version>
+				<version>3.5.0.6</version>
+				<version>3.5.0.7</version>
+                <!-- Ends for pkp/pkp-lib#14099 -->
+			</compatibility>
+			<certification type="official"/>
+			<description>Bugfix release for OJS 3.5.0-4 and later</description>
 		</release>
 	</plugin>
 	<plugin category="themes" product="healthSciences">
@@ -3890,7 +4257,15 @@
 		<release date="2025-03-13" version="1.1.3.0" md5="7135fb79fba6fb5779b95bf7e402b1d3">
 			<package>https://github.com/pkp/healthSciences/releases/download/v1_1_3-0/healthSciences-v1_1_3-0.tar.gz</package>
 			<compatibility application="ojs2">
-				<version>~3.5.0.0</version>
+				<version>3.5.0.0</version>
+				<version>3.5.0.1</version>
+				<version>3.5.0.2</version>
+				<version>3.5.0.3</version>
+				<version>3.5.0.4</version>
+				<version>3.5.0.5</version>
+				<version>3.5.0.6</version>
+				<version>3.5.0.7</version>
+                <!-- Ends for pkp/pkp-lib#14099 -->
 			</compatibility>
 			<certification type="official"/>
 			<description>Compatibility release for OJS 3.5.0</description>
@@ -3898,7 +4273,15 @@
 		<release date="2025-11-13" version="1.1.3.1" md5="758d4b9cae1ceeedc18c37e44519a6db">
 			<package>https://github.com/pkp/healthSciences/releases/download/v1_1_3-1/healthSciences-v1_1_3-1.tar.gz</package>
 			<compatibility application="ojs2">
-				<version>~3.5.0.0</version>
+				<version>3.5.0.0</version>
+				<version>3.5.0.1</version>
+				<version>3.5.0.2</version>
+				<version>3.5.0.3</version>
+				<version>3.5.0.4</version>
+				<version>3.5.0.5</version>
+				<version>3.5.0.6</version>
+				<version>3.5.0.7</version>
+                <!-- Ends for pkp/pkp-lib#14099 -->
 			</compatibility>
 			<certification type="official"/>
 			<description>Bugfix release for OJS 3.5.0</description>
@@ -3906,7 +4289,23 @@
 		<release date="2026-05-21" version="1.1.3.2" md5="14f172c5c66d26547acf4e6ff86ef974">
 			<package>https://github.com/pkp/healthSciences/releases/download/v1_1_3-2/healthSciences-v1_1_3-2.tar.gz</package>
 			<compatibility application="ojs2">
-				<version>~3.5.0.4</version>
+				<version>3.5.0.4</version>
+				<version>3.5.0.5</version>
+				<version>3.5.0.6</version>
+				<version>3.5.0.7</version>
+                <!-- Ends for pkp/pkp-lib#14099 -->
+			</compatibility>
+			<certification type="official"/>
+			<description>Bugfix release for OJS 3.5.0-4</description>
+		</release>
+		<release date="2026-12-11" version="1.1.3.3" md5="c19a86c33f97d23b72928682a2c55688">
+			<package>https://github.com/pkp/healthSciences/releases/download/v1_1_3-3/healthSciences-v1_1_3-3.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>3.5.0.4</version>
+				<version>3.5.0.5</version>
+				<version>3.5.0.6</version>
+				<version>3.5.0.7</version>
+                <!-- Ends for pkp/pkp-lib#14099 -->
 			</compatibility>
 			<certification type="official"/>
 			<description>Bugfix release for OJS 3.5.0-4</description>
@@ -3994,6 +4393,14 @@
 			</compatibility>
 			<certification type="official" />
 			<description>A security release for OJS 3.5.</description>
+		</release>
+		<release date="2026-11-27" version="1.0.5.2" md5="e2a99b90c13f627506979c880128ef1e">
+			<package>https://github.com/pkp/defaultManuscript/releases/download/v1_0_5-2/defaultManuscript-v1_0_5-2.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>~3.5.0.0</version>
+			</compatibility>
+			<certification type="official" />
+			<description>A bugfix release for OJS 3.5.</description>
 		</release>
 	</plugin>
 	<plugin category="themes" product="material">
@@ -4244,6 +4651,14 @@
 			</compatibility>
 			<certification type="reviewed" />
 			<description>Initial release of the Ammonite Theme for version 3.5.0.0.</description>
+		</release>
+		<release date="2026-12-09" version="3.5.5.0" md5="114cb76a632c6b36da4eb78bc30cefb2">
+			<package>https://github.com/Godoy0722/ammoniteTheme/releases/download/v3.5.5/ammoniteTheme-3.5.5.0.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>~3.5.0.0</version>
+			</compatibility>
+			<certification type="reviewed" />
+			<description>Adds ALTCHA support to the login and lost password pages and removes the external homepage image fallback.</description>
 		</release>
 	</plugin>
 	<plugin category="generic" product="texture">
@@ -4528,7 +4943,15 @@
 		<release date="2025-03-13" version="1.1.3.0" md5="1a3fb044cbd8812a7fe3eb43bd4a12e5">
 			<package>https://github.com/pkp/immersion/releases/download/v1_1_3-0/immersion-v1_1_3-0.tar.gz</package>
 			<compatibility application="ojs2">
-				<version>~3.5.0.0</version>
+				<version>3.5.0.0</version>
+				<version>3.5.0.1</version>
+				<version>3.5.0.2</version>
+				<version>3.5.0.3</version>
+				<version>3.5.0.4</version>
+				<version>3.5.0.5</version>
+				<version>3.5.0.6</version>
+				<version>3.5.0.7</version>
+                <!-- Ends for pkp/pkp-lib#14099 -->
 			</compatibility>
 			<certification type="official"/>
 			<description>Compatibility release for OJS 3.5.0</description>
@@ -4536,7 +4959,15 @@
 		<release date="2025-07-31" version="1.1.3.1" md5="566e45258fd94d1fd3d89e4104d07b19">
 			<package>https://github.com/pkp/immersion/releases/download/v1_1_3-1/immersion-v1_1_3-1.tar.gz</package>
 			<compatibility application="ojs2">
-				<version>~3.5.0.0</version>
+				<version>3.5.0.0</version>
+				<version>3.5.0.1</version>
+				<version>3.5.0.2</version>
+				<version>3.5.0.3</version>
+				<version>3.5.0.4</version>
+				<version>3.5.0.5</version>
+				<version>3.5.0.6</version>
+				<version>3.5.0.7</version>
+                <!-- Ends for pkp/pkp-lib#14099 -->
 			</compatibility>
 			<certification type="official"/>
 			<description>Bugfix release for OJS 3.5.0</description>
@@ -4544,7 +4975,15 @@
 		<release date="2025-11-12" version="1.1.3.2" md5="fc4fe9ac2c672ac013bb7a138df635e5">
 			<package>https://github.com/pkp/immersion/releases/download/v1_1_3-2/immersion-v1_1_3-2.tar.gz</package>
 			<compatibility application="ojs2">
-				<version>~3.5.0.0</version>
+				<version>3.5.0.0</version>
+				<version>3.5.0.1</version>
+				<version>3.5.0.2</version>
+				<version>3.5.0.3</version>
+				<version>3.5.0.4</version>
+				<version>3.5.0.5</version>
+				<version>3.5.0.6</version>
+				<version>3.5.0.7</version>
+                <!-- Ends for pkp/pkp-lib#14099 -->
 			</compatibility>
 			<certification type="official"/>
 			<description>Security release for OJS 3.5.0</description>
@@ -4552,7 +4991,23 @@
 		<release date="2026-05-21" version="1.1.3.3" md5="49ba80c3cb90cc52c3c002b5a98875d2">
 			<package>https://github.com/pkp/immersion/releases/download/v1_1_3-3/immersion-v1_1_3-3.tar.gz</package>
 			<compatibility application="ojs2">
-				<version>~3.5.0.4</version>
+				<version>3.5.0.4</version>
+				<version>3.5.0.5</version>
+				<version>3.5.0.6</version>
+				<version>3.5.0.7</version>
+                <!-- Ends for pkp/pkp-lib#14099 -->
+			</compatibility>
+			<certification type="official"/>
+			<description>Bugfix release for OJS 3.5.0-4</description>
+		</release>
+		<release date="2026-12-10" version="1.1.3.4" md5="6022de2388c9ca5be0ec05e0f82d5269">
+			<package>https://github.com/pkp/immersion/releases/download/v1_1_3-4/immersion-v1_1_3-4.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>3.5.0.4</version>
+				<version>3.5.0.5</version>
+				<version>3.5.0.6</version>
+				<version>3.5.0.7</version>
+                <!-- Ends for pkp/pkp-lib#14099 -->
 			</compatibility>
 			<certification type="official"/>
 			<description>Bugfix release for OJS 3.5.0-4</description>
@@ -6338,6 +6793,53 @@
 			<certification type="partner" />
 			<description>Release of the Better Password plugin for OJS/OMP/OPS 3.3</description>
 		</release>
+		<release date="2026-12-21" version="1.2.1.1" md5="042b601fd7d4dd2fd8732de18cb10845">
+			<package>https://github.com/ulsdevteam/pkp-betterPassword/releases/download/v1.2.1-1/betterPassword-1.2.1-1.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>3.3.0.0</version>
+				<version>3.3.0.1</version>
+				<version>3.3.0.2</version>
+				<version>3.3.0.3</version>
+				<version>3.3.0.4</version>
+				<version>3.3.0.5</version>
+				<version>3.3.0.6</version>
+				<version>3.3.0.7</version>
+				<version>3.3.0.8</version>
+				<version>3.3.0.9</version>
+				<version>3.3.0.10</version>
+				<version>~3.3.0.0</version>
+			</compatibility>
+			<compatibility application="omp">
+				<version>3.3.0.0</version>
+				<version>3.3.0.1</version>
+				<version>3.3.0.2</version>
+				<version>3.3.0.3</version>
+				<version>3.3.0.4</version>
+				<version>3.3.0.5</version>
+				<version>3.3.0.6</version>
+				<version>3.3.0.7</version>
+				<version>3.3.0.8</version>
+				<version>3.3.0.9</version>
+				<version>3.3.0.10</version>
+				<version>~3.3.0.0</version>
+			</compatibility>
+			<compatibility application="ops">
+				<version>3.3.0.0</version>
+				<version>3.3.0.1</version>
+				<version>3.3.0.2</version>
+				<version>3.3.0.3</version>
+				<version>3.3.0.4</version>
+				<version>3.3.0.5</version>
+				<version>3.3.0.6</version>
+				<version>3.3.0.7</version>
+				<version>3.3.0.8</version>
+				<version>3.3.0.9</version>
+				<version>3.3.0.10</version>
+				<version>~3.3.0.0</version>
+			</compatibility>
+			<certification type="partner" />
+			<description>Release of the Better Password plugin for OJS/OMP/OPS 3.3</description>
+		</release>
 		<release date="2024-02-26" version="1.3.0.0" md5="f5dc973fefa21cf321b87ff139c128be">
 			<package>https://github.com/ulsdevteam/pkp-betterPassword/releases/download/v1.3.0-0/betterPassword-v1.3.0-0.tar.gz</package>
 			<compatibility application="ojs2">
@@ -6394,8 +6896,36 @@
 			<certification type="partner" />
 			<description>Release of the Better Password plugin for OJS/OMP/OPS 3.4</description>
 		</release>
+		<release date="2026-12-21" version="1.3.2.1" md5="4624a4c8f6a13c70c0d41158074337b2">
+			<package>https://github.com/ulsdevteam/pkp-betterPassword/releases/download/v1.3.2-1/betterPassword-1.3.2-1.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>~3.4.0.0</version>
+			</compatibility>
+			<compatibility application="omp">
+				<version>~3.4.0.0</version>
+			</compatibility>
+			<compatibility application="ops">
+				<version>~3.4.0.0</version>
+			</compatibility>
+			<certification type="partner" />
+			<description>Release of the Better Password plugin for OJS/OMP/OPS 3.4</description>
+		</release>
 		<release date="2026-05-01" version="1.4.1.0" md5="585d660c5ec394559928f449ed12133d">
 			<package>https://github.com/ulsdevteam/pkp-betterPassword/releases/download/v1.4.1-0/betterPassword-1.4.1-0.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>~3.5.0.0</version>
+			</compatibility>
+			<compatibility application="omp">
+				<version>~3.5.0.0</version>
+			</compatibility>
+			<compatibility application="ops">
+				<version>~3.5.0.0</version>
+			</compatibility>
+			<certification type="partner" />
+			<description>Release of the Better Password plugin for OJS/OMP/OPS 3.5</description>
+		</release>
+		<release date="2026-12-21" version="1.4.1.1" md5="9e65d4fad12ff0b452ca0a4195d9521e">
+			<package>https://github.com/ulsdevteam/pkp-betterPassword/releases/download/v1.4.1-1/betterPassword-1.4.1-1.tar.gz</package>
 			<compatibility application="ojs2">
 				<version>~3.5.0.0</version>
 			</compatibility>
@@ -6996,6 +7526,17 @@
 			</compatibility>
 			<certification type="official"/>
 			<description>Updated to reinclude Quicksubmit plugin compatibility</description>
+		</release>
+		<release date="2026-12-07" version="3.0.0.2" md5="0def1aff90be125307fbfc6c7fcc2374">
+			<package>https://github.com/pkp/authorRequirements/releases/download/v3.0.0-2/authorRequirements-v3.0.0-2.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>~3.5.0.4</version>
+			</compatibility>
+			<compatibility application="omp">
+				<version>~3.5.0.4</version>
+			</compatibility>
+			<certification type="official"/>
+			<description>Updated for OJS/OMP 3.5 compatibility</description>
 		</release>
 	</plugin>
 	<plugin category="generic" product="controlPublicFiles">
@@ -8055,7 +8596,15 @@
 		<release date="2025-03-13" version="1.1.3.0" md5="1db700cc4d2b0f83144b0f06a8d1a45c">
 			<package>https://github.com/pkp/pragma/releases/download/v1_1_3-0/pragma-v1_1_3-0.tar.gz</package>
 			<compatibility application="ojs2">
-				<version>~3.5.0.0</version>
+				<version>3.5.0.0</version>
+				<version>3.5.0.1</version>
+				<version>3.5.0.2</version>
+				<version>3.5.0.3</version>
+				<version>3.5.0.4</version>
+				<version>3.5.0.5</version>
+				<version>3.5.0.6</version>
+				<version>3.5.0.7</version>
+                <!-- Ends for pkp/pkp-lib#14099 -->
 			</compatibility>
 			<certification type="official"/>
 			<description>Compatibility release for OJS 3.5.0</description>
@@ -8063,7 +8612,15 @@
 		<release date="2025-11-12" version="1.1.3.1" md5="678ea0a5d4a5620098c13d3464e63c2f">
 			<package>https://github.com/pkp/pragma/releases/download/v1_1_3-1/pragma-v1_1_3-1.tar.gz</package>
 			<compatibility application="ojs2">
-				<version>~3.5.0.0</version>
+				<version>3.5.0.0</version>
+				<version>3.5.0.1</version>
+				<version>3.5.0.2</version>
+				<version>3.5.0.3</version>
+				<version>3.5.0.4</version>
+				<version>3.5.0.5</version>
+				<version>3.5.0.6</version>
+				<version>3.5.0.7</version>
+                <!-- Ends for pkp/pkp-lib#14099 -->
 			</compatibility>
 			<certification type="official"/>
 			<description>Security release for OJS 3.5.0</description>
@@ -8071,7 +8628,23 @@
 		<release date="2026-05-21" version="1.1.3.2" md5="e31a957d6dd6e4242c5ee090e480c852">
 			<package>https://github.com/pkp/pragma/releases/download/v1_1_3-2/pragma-v1_1_3-2.tar.gz</package>
 			<compatibility application="ojs2">
-				<version>~3.5.0.4</version>
+				<version>3.5.0.4</version>
+				<version>3.5.0.5</version>
+				<version>3.5.0.6</version>
+				<version>3.5.0.7</version>
+                <!-- Ends for pkp/pkp-lib#14099 -->
+			</compatibility>
+			<certification type="official"/>
+			<description>Bugfix release for OJS 3.5.0-4</description>
+		</release>
+		<release date="2026-12-11" version="1.1.3.3" md5="7fb81b6cdea8353e3d81b0d626b0d535">
+			<package>https://github.com/pkp/pragma/releases/download/v1_1_3-3/pragma-v1_1_3-3.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>3.5.0.4</version>
+				<version>3.5.0.5</version>
+				<version>3.5.0.6</version>
+				<version>3.5.0.7</version>
+                <!-- Ends for pkp/pkp-lib#14099 -->
 			</compatibility>
 			<certification type="official"/>
 			<description>Bugfix release for OJS 3.5.0-4</description>
@@ -8224,12 +8797,12 @@
 		<homepage>https://github.com/RBoelter/citations</homepage>
 		<summary locale="en">Shows the total number of citations and a "cited by" article list from Scopus and/or Crossref.</summary>
 		<summary locale="en_US">Shows the total number of citations and a "cited by" article list from Scopus and/or Crossref.</summary>
-		<description locale="en"><![CDATA[<p>This plugin uses the DOI of an article to get all citations from Scopus and/or Crossref. Google Scholar and PubMed are also supported. The count and list of citations is displayed in the sidebar of the article details. It is possible to choose between the different providers and display only the amount of results if the list is not desired.</p> <p>For more information check <a href="https://github.com/RBoelter/citations">GitHub</a></p>]]></description>
-		<description locale="en_US"><![CDATA[<p>This plugin uses the DOI of an article to get all citations from Scopus and/or Crossref. Google Scholar and PubMed are also supported. The count and list of citations is displayed in the sidebar of the article details. It is possible to choose between the different providers and display only the amount of results if the list is not desired.</p> <p>For more information check <a href="https://github.com/RBoelter/citations">GitHub</a></p>]]></description>
+		<description locale="en"><![CDATA[<p>This plugin uses the DOI of an article to get its citations from Scopus and/or Crossref. Google Scholar and Europe PMC are also supported. The count and list of citations are displayed in the article details. It is possible to choose between the different providers and to display only the number of citations if the list is not desired.</p> <p>The citations are fetched by the journal's server, only for the journal's own published articles, and cached for a day. Crossref and Scopus receive the article's DOI together with the journal's own Crossref credentials or Scopus API key; Europe PMC receives the DOI. The reader's browser does not contact these services.</p> <p>For more information check <a href="https://github.com/RBoelter/citations">GitHub</a></p>]]></description>
+		<description locale="en_US"><![CDATA[<p>This plugin uses the DOI of an article to get its citations from Scopus and/or Crossref. Google Scholar and Europe PMC are also supported. The count and list of citations are displayed in the article details. It is possible to choose between the different providers and to display only the number of citations if the list is not desired.</p> <p>The citations are fetched by the journal's server, only for the journal's own published articles, and cached for a day. Crossref and Scopus receive the article's DOI together with the journal's own Crossref credentials or Scopus API key; Europe PMC receives the DOI. The reader's browser does not contact these services.</p> <p>For more information check <a href="https://github.com/RBoelter/citations">GitHub</a></p>]]></description>
 		<maintainer>
 			<name>Ronny Bölter</name>
 			<institution>Leibniz Institute for Psychology (ZPID), Trier, Germany</institution>
-			<email>rb@leibniz-psychology.org</email>
+			<email>ronny+github@boelter.dev</email>
 		</maintainer>
 		<release date="2021-01-19" version="3.2.0.2" md5="e0195313373714a960243eb2a3d6b12e">
 			<package>https://github.com/RBoelter/citations/releases/download/v3_2_0-2/citations-v3_2_0-2.tar.gz</package>
@@ -8292,6 +8865,22 @@
 			</compatibility>
 			<certification type="reviewed"/>
 			<description>The plugin was completely rewritten for OJS 3.4 and to clean up old (terrible) code and replace it with new, more maintainable, Sonarqube-tested code.</description>
+		</release>
+		<release date="2026-12-05" version="3.4.0.4" md5="d29cb824bb22f8d37d19d82dc069a3ec">
+			<package>https://github.com/RBoelter/citations/releases/download/v3_4_0-4/citations-v3_4_0-4.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>~3.4.0.0</version>
+			</compatibility>
+			<certification type="reviewed"/>
+			<description>Security and review fixes: the citations endpoint only serves the journal's own published articles and caches the results; stored Scopus and Crossref credentials are never sent back to the browser or written to the log; the article page no longer inserts service responses as HTML; the "total number of citations" setting takes effect. Crossref now lists every type of citing work. Also fixes the Europe PMC count and a PHP 8.1 deprecation notice.</description>
+		</release>
+		<release date="2026-12-05" version="3.5.0.3" md5="f2bbb64f4d8936e2d36e802321573b19">
+			<package>https://github.com/RBoelter/citations/releases/download/v3_5_0-3/citations-v3_5_0-3.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>~3.5.0.0</version>
+			</compatibility>
+			<certification type="reviewed"/>
+			<description>First plugin gallery release for OJS 3.5. The citations endpoint only serves the journal's own published articles and caches the results; stored Scopus and Crossref credentials are never sent back to the browser or written to the log; the article page no longer inserts service responses as HTML; the "total number of citations" setting takes effect. Crossref now lists every type of citing work. Also fixes the Europe PMC count and a PHP 8.1 deprecation notice.</description>
 		</release>
 	</plugin>
 	<plugin category="importexport" product="portico">
@@ -9429,6 +10018,39 @@ the registration of DOIs with mEDRA.</p>]]></description>
 			<description locale="es_ES">Esta versión corrige un error menor que afectaba a la recuperación de las últimas decisiones de envíos</description>
 			<description locale="pt_BR">Esta versão corrige um pequeno erro que afetava a recuperação das últimas decisões de submissões</description>
 		</release>
+		<release date="2026-11-09" version="2.4.6.8" md5="3fa8601735928fe821ce492f5b042391">
+			<package>https://github.com/lepidus/scieloSubmissionsReport/releases/download/v2.4.6.8/scieloSubmissionsReport.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>3.3.0.1</version>
+				<version>3.3.0.2</version>
+				<version>3.3.0.3</version>
+				<version>3.3.0.4</version>
+				<version>3.3.0.5</version>
+				<version>3.3.0.6</version>
+				<version>3.3.0.7</version>
+				<version>3.3.0.8</version>
+				<version>3.3.0.9</version>
+				<version>3.3.0.10</version>
+				<version>~3.3.0.0</version>
+			</compatibility>
+			<compatibility application="ops">
+				<version>3.3.0.1</version>
+				<version>3.3.0.2</version>
+				<version>3.3.0.3</version>
+				<version>3.3.0.4</version>
+				<version>3.3.0.5</version>
+				<version>3.3.0.6</version>
+				<version>3.3.0.7</version>
+				<version>3.3.0.8</version>
+				<version>3.3.0.9</version>
+				<version>3.3.0.10</version>
+				<version>~3.3.0.0</version>
+			</compatibility>
+			<certification type="reviewed"/>
+			<description locale="en_US">Security fix: texts starting with formula symbols are now exported as text, so they are not interpreted as formulas when the report is opened in a spreadsheet.</description>
+			<description locale="es_ES">Corrección de seguridad: los textos que empiezan con símbolos de fórmula ahora se exportan como texto, para que no se interpreten como fórmulas al abrir el informe en una hoja de cálculo.</description>
+			<description locale="pt_BR">Correção de segurança: textos que começam com símbolos de fórmula agora são exportados como texto, para que não sejam interpretados como fórmulas quando o relatório é aberto em uma planilha.</description>
+		</release>
 		<release date="2024-11-06" version="3.0.2.1" md5="267623738b12e249beec161a43722c3d">
 			<package>https://github.com/lepidus/scieloSubmissionsReport/releases/download/v3.0.2.1/scieloSubmissionsReport.tar.gz</package>
 			<compatibility application="ojs2">
@@ -9507,6 +10129,19 @@ the registration of DOIs with mEDRA.</p>]]></description>
 			<description locale="es">Esta versión corrige pequeños errores en la generación del informe</description>
 			<description locale="pt_BR">Esta versão corrige pequenos erros na geração do relatório</description>
 		</release>
+		<release date="2026-11-09" version="3.0.6.4" md5="6b675578cdfd60e45fc6d573b9d2babc">
+			<package>https://github.com/lepidus/scieloSubmissionsReport/releases/download/v3.0.6.4/scieloSubmissionsReport.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>~3.4.0.0</version>
+			</compatibility>
+			<compatibility application="ops">
+				<version>~3.4.0.0</version>
+			</compatibility>
+			<certification type="reviewed"/>
+			<description locale="en">Security fix: texts starting with formula symbols are now exported as text, so they are not interpreted as formulas when the report is opened in a spreadsheet.</description>
+			<description locale="es">Corrección de seguridad: los textos que empiezan con símbolos de fórmula ahora se exportan como texto, para que no se interpreten como fórmulas al abrir el informe en una hoja de cálculo.</description>
+			<description locale="pt_BR">Correção de segurança: textos que começam com símbolos de fórmula agora são exportados como texto, para que não sejam interpretados como fórmulas quando o relatório é aberto em uma planilha.</description>
+		</release>
 		<release date="2026-07-31" version="4.0.1.1" md5="08a91acf7b7766e602255755919536e1">
 			<package>https://github.com/lepidus/scieloSubmissionsReport/releases/download/v4.0.1.1/scieloSubmissionsReport.tar.gz</package>
 			<compatibility application="ojs2">
@@ -9545,6 +10180,19 @@ the registration of DOIs with mEDRA.</p>]]></description>
 			<description locale="en">This release fixes minor issues in report generation</description>
 			<description locale="es">Esta versión corrige pequeños errores en la generación del informe</description>
 			<description locale="pt_BR">Esta versão corrige pequenos erros na geração do relatório</description>
+		</release>
+		<release date="2026-11-09" version="4.0.1.4" md5="3582bb9bf54321620c8e75d0ae7dd700">
+			<package>https://github.com/lepidus/scieloSubmissionsReport/releases/download/v4.0.1.4/scieloSubmissionsReport.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>~3.5.0.0</version>
+			</compatibility>
+			<compatibility application="ops">
+				<version>~3.5.0.0</version>
+			</compatibility>
+			<certification type="reviewed"/>
+			<description locale="en">Security fix: texts starting with formula symbols are now exported as text, so they are not interpreted as formulas when the report is opened in a spreadsheet.</description>
+			<description locale="es">Corrección de seguridad: los textos que empiezan con símbolos de fórmula ahora se exportan como texto, para que no se interpreten como fórmulas al abrir el informe en una hoja de cálculo.</description>
+			<description locale="pt_BR">Correção de segurança: textos que começam com símbolos de fórmula agora são exportados como texto, para que não sejam interpretados como fórmulas quando o relatório é aberto em uma planilha.</description>
 		</release>
 	</plugin>
 	<plugin category="generic" product="epubViewer">
@@ -10564,6 +11212,28 @@ the registration of DOIs with mEDRA.</p>]]></description>
 			<description locale="pt_BR">Corrige erro na migração do plugin.</description>
 			<description locale="es_ES">Corrige error en la migración del módulo.</description>
 		</release>
+		<release date="2026-11-09" version="1.4.1.2" md5="e0b7e8e0aa7f86cd1c92062ce938907a">
+			<package>https://github.com/lepidus/doiInSummary/releases/download/v1.4.1.2/doiInSummary.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>3.3.0.0</version>
+				<version>3.3.0.1</version>
+				<version>3.3.0.2</version>
+				<version>3.3.0.3</version>
+				<version>3.3.0.4</version>
+				<version>3.3.0.5</version>
+				<version>3.3.0.6</version>
+				<version>3.3.0.7</version>
+				<version>3.3.0.8</version>
+				<version>3.3.0.9</version>
+				<version>3.3.0.10</version>
+				<version>~3.3.0.0</version>
+			</compatibility>
+			<certification type="reviewed"/>
+			<description locale="en">Security fix: the DOI link in the issue table of contents is now built and displayed safely.</description>
+			<description locale="en_US">Security fix: the DOI link in the issue table of contents is now built and displayed safely.</description>
+			<description locale="pt_BR">Correção de segurança: o link do DOI no sumário da edição agora é gerado e exibido com segurança.</description>
+			<description locale="es_ES">Corrección de seguridad: el enlace DOI en la tabla de contenidos del número ahora se genera y se muestra de forma segura.</description>
+		</release>
 		<release date="2026-08-20" version="3.0.0.0" md5="1cd22168f62d8251827c8d629946cf5c">
 			<package>https://github.com/lepidus/doiInSummary/releases/download/v3.0.0.0/doiInSummary.tar.gz</package>
 			<compatibility application="ojs2">
@@ -10574,6 +11244,17 @@ the registration of DOIs with mEDRA.</p>]]></description>
 			<description locale="en_US">Adapts plugin to OJS 3.5.0.</description>
 			<description locale="pt_BR">Adapta o plugin para o OJS 3.5.0.</description>
 			<description locale="es_ES">Adapta el modulo para OJS 3.5.0.</description>
+		</release>
+		<release date="2026-11-30" version="3.0.1.0" md5="f46206ae09e5c9076a8e12361691ce3f">
+			<package>https://github.com/lepidus/doiInSummary/releases/download/v3.0.1.0/doiInSummary.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>~3.5.0.0</version>
+			</compatibility>
+			<certification type="reviewed"/>
+			<description locale="en">Address OJS 3.5 review feedback on DOI display, asset loading, and installation docs</description>
+			<description locale="en_US">Address OJS 3.5 review feedback on DOI display, asset loading, and installation docs</description>
+			<description locale="pt_BR">Atender às sugestões da revisão para o OJS 3.5 sobre a exibição do DOI, o carregamento de CSS e JavaScript e as instruções de instalação</description>
+			<description locale="es_ES">Atender las sugerencias de la revisión para OJS 3.5 sobre la visualización del DOI, la carga de CSS y JavaScript y las instrucciones de instalación</description>
 		</release>
 	</plugin>
 	<plugin category="themes" product="gopher">
@@ -11709,6 +12390,27 @@ the registration of DOIs with mEDRA.</p>]]></description>
 			<description locale="pt_BR"><![CDATA[<ul><li>Envia os números de auxílio do plugin Funding.</li><li>Artigos publicados em edições agendadas agora são enviados.</li><li>Correções gerais.</li></ul>]]></description>
 			<description locale="es_ES"><![CDATA[<ul><li>Envía los números de ayuda del módulo Funding.</li><li>Los artículos publicados en números programados ahora se envían.</li><li>Correcciones generales.</li></ul>]]></description>
 		</release>
+		<release date="2026-11-10" version="1.1.5.2" md5="11db805b4df04937c8282889a9bcab0f">
+			<package>https://github.com/lepidus/OASwitchboard/releases/download/v1.1.5.2/OASwitchboard.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>3.3.0.0</version>
+				<version>3.3.0.1</version>
+				<version>3.3.0.2</version>
+				<version>3.3.0.3</version>
+				<version>3.3.0.4</version>
+				<version>3.3.0.5</version>
+				<version>3.3.0.6</version>
+				<version>3.3.0.7</version>
+				<version>3.3.0.8</version>
+				<version>3.3.0.9</version>
+				<version>3.3.0.10</version>
+				<version>~3.3.0.0</version>
+			</compatibility>
+			<certification type="reviewed"/>
+			<description locale="en_US">Security and reliability update: protects settings against changes through malicious links or pages, reports missing usernames or passwords, allows journals to publish without sending messages when the plugin is not configured, and recognizes saved settings immediately after an upgrade. The OA Switchboard tab only lists article requirements once the plugin is configured.</description>
+			<description locale="pt_BR">Atualização de segurança e confiabilidade: protege as configurações contra alterações por links ou páginas maliciosas, informa quando falta o usuário ou a senha, permite que os periódicos publiquem sem enviar mensagens quando o plugin não está configurado e reconhece as configurações salvas imediatamente após uma atualização. A aba OA Switchboard só lista os requisitos do artigo quando o plugin está configurado.</description>
+			<description locale="es_ES">Actualización de seguridad y fiabilidad: protege la configuración contra cambios mediante enlaces o páginas maliciosas, informa cuando falta el usuario o la contraseña, permite que las revistas publiquen sin enviar mensajes cuando el módulo no está configurado y reconoce la configuración guardada inmediatamente después de una actualización. La pestaña OA Switchboard solo muestra los requisitos del artículo cuando el módulo está configurado.</description>
+		</release>
 		<release date="2025-11-14" version="2.0.2.0" md5="0bff84bf775eb92ea558b5aafda33838">
 			<package>https://github.com/lepidus/OASwitchboard/releases/download/v2.0.2.0/OASwitchboard.tar.gz</package>
 			<compatibility application="ojs2">
@@ -11749,6 +12451,16 @@ the registration of DOIs with mEDRA.</p>]]></description>
 			<description locale="pt_BR"><![CDATA[<ul><li>Envia os números de auxílio do plugin Funding.</li><li>Artigos publicados em edições agendadas, ou com DOI atribuído na publicação, agora são enviados.</li><li>Correções gerais.</li></ul>]]></description>
 			<description locale="es"><![CDATA[<ul><li>Envía los números de ayuda del módulo Funding.</li><li>Los artículos publicados en números programados, o con DOI asignado al publicar, ahora se envían.</li><li>Correcciones generales.</li></ul>]]></description>
 		</release>
+		<release date="2026-11-10" version="2.0.4.1" md5="696b961f0f7ad1498e51276992dc88bd">
+			<package>https://github.com/lepidus/OASwitchboard/releases/download/v2.0.4.1/OASwitchboard.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>~3.4.0.0</version>
+			</compatibility>
+			<certification type="reviewed"/>
+			<description locale="en">Security and reliability update: protects settings against changes through malicious links or pages, reports missing usernames or passwords, allows journals to publish without sending messages when the plugin is not configured, and recognizes saved settings immediately after an upgrade. The OA Switchboard tab only lists article requirements once the plugin is configured. Improves protection of access credentials in server error logs.</description>
+			<description locale="pt_BR">Atualização de segurança e confiabilidade: protege as configurações contra alterações por links ou páginas maliciosas, informa quando falta o usuário ou a senha, permite que os periódicos publiquem sem enviar mensagens quando o plugin não está configurado e reconhece as configurações salvas imediatamente após uma atualização. A aba OA Switchboard só lista os requisitos do artigo quando o plugin está configurado. Aprimora a proteção das credenciais de acesso nos registros de erros do servidor.</description>
+			<description locale="es">Actualización de seguridad y fiabilidad: protege la configuración contra cambios mediante enlaces o páginas maliciosas, informa cuando falta el usuario o la contraseña, permite que las revistas publiquen sin enviar mensajes cuando el módulo no está configurado y reconoce la configuración guardada inmediatamente después de una actualización. La pestaña OA Switchboard solo muestra los requisitos del artículo cuando el módulo está configurado. Mejora la protección de las credenciales de acceso en los registros de errores del servidor.</description>
+		</release>
 		<release date="2026-09-02" version="3.0.1.5" md5="47eda6e2e0edfce8d2ade2c7e5623050">
 			<package>https://github.com/lepidus/OASwitchboard/releases/download/v3.0.1.5/OASwitchboard.tar.gz</package>
 			<compatibility application="ojs2">
@@ -11768,6 +12480,16 @@ the registration of DOIs with mEDRA.</p>]]></description>
 			<description locale="en"><![CDATA[<ul><li>Sends the grant numbers from the Funding plugin.</li><li>Fixes the publication date sent to OA Switchboard.</li><li>Articles published in scheduled issues, or with DOIs assigned at publication, are now sent.</li><li>Editors can check and resend the message in the article's OA Switchboard tab.</li></ul>]]></description>
 			<description locale="pt_BR"><![CDATA[<ul><li>Envia os números de auxílio do plugin Funding.</li><li>Corrige a data de publicação enviada ao OA Switchboard.</li><li>Artigos publicados em edições agendadas, ou com DOI atribuído na publicação, agora são enviados.</li><li>Editores podem acompanhar e reenviar a mensagem na aba OA Switchboard do artigo.</li></ul>]]></description>
 			<description locale="es"><![CDATA[<ul><li>Envía los números de ayuda del módulo Funding.</li><li>Corrige la fecha de publicación enviada a OA Switchboard.</li><li>Los artículos publicados en números programados, o con DOI asignado al publicar, ahora se envían.</li><li>Los editores pueden seguir y reenviar el mensaje en la pestaña OA Switchboard del artículo.</li></ul>]]></description>
+		</release>
+		<release date="2026-11-10" version="3.0.3.2" md5="12fafd5e414e84cbf5eda4c7b821ea88">
+			<package>https://github.com/lepidus/OASwitchboard/releases/download/v3.0.3.2/OASwitchboard.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>~3.5.0.0</version>
+			</compatibility>
+			<certification type="reviewed"/>
+			<description locale="en">Security and reliability update: protects settings against changes through malicious links or pages, reports missing usernames or passwords, allows journals to publish without sending messages when the plugin is not configured, and recognizes saved settings immediately after an upgrade. Removes access credentials from server error logs and prevents messages from being sent for articles unpublished before delivery.</description>
+			<description locale="pt_BR">Atualização de segurança e confiabilidade: protege as configurações contra alterações por links ou páginas maliciosas, informa quando falta o usuário ou a senha, permite que os periódicos publiquem sem enviar mensagens quando o plugin não está configurado e reconhece as configurações salvas imediatamente após uma atualização. Remove as credenciais de acesso dos registros de erros do servidor e impede o envio de mensagens de artigos cuja publicação foi desfeita antes do envio.</description>
+			<description locale="es">Actualización de seguridad y fiabilidad: protege la configuración contra cambios mediante enlaces o páginas maliciosas, informa cuando falta el usuario o la contraseña, permite que las revistas publiquen sin enviar mensajes cuando el módulo no está configurado y reconoce la configuración guardada inmediatamente después de una actualización. Elimina las credenciales de acceso de los registros de errores del servidor e impide el envío de mensajes de artículos cuya publicación se haya retirado antes del envío.</description>
 		</release>
 	</plugin>
 	<plugin category="generic" product="deleteIncompleteSubmissions">
@@ -12100,6 +12822,27 @@ the registration of DOIs with mEDRA.</p>]]></description>
 			<description locale="pt_BR">Ajustes no envio de dados: preserva caracteres especiais no XML e envia a planilha no formato CSV.</description>
 			<description locale="es_ES">Ajustes en el envío de datos: preserva caracteres especiales en el XML y envía la hoja de cálculo en formato CSV.</description>
 		</release>
+		<release date="2026-07-08" version="1.5.5.7" md5="cca47b261a4b203d8be1c152fb37be58">
+			<package>https://github.com/lepidus/carinianaPreservation/releases/download/v1.5.5.7/carinianaPreservation.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>3.3.0.0</version>
+				<version>3.3.0.1</version>
+				<version>3.3.0.2</version>
+				<version>3.3.0.3</version>
+				<version>3.3.0.4</version>
+				<version>3.3.0.5</version>
+				<version>3.3.0.6</version>
+				<version>3.3.0.7</version>
+				<version>3.3.0.8</version>
+				<version>3.3.0.9</version>
+				<version>3.3.0.10</version>
+				<version>~3.3.0.0</version>
+			</compatibility>
+			<certification type="reviewed"/>
+			<description locale="en_US">Improves security by protecting sensitive actions, validating attachment types and the CC email address, and handling attachments and temporary files more securely.</description>
+			<description locale="pt_BR">Reforça a segurança de ações sensíveis, valida os tipos de anexo e o endereço de e-mail em cópia e melhora o tratamento de anexos e arquivos temporários.</description>
+			<description locale="es_ES">Refuerza la seguridad de las acciones sensibles, valida los tipos de archivo adjunto y la dirección de correo en copia, y mejora el manejo de archivos adjuntos y temporales.</description>
+		</release>
 		<release date="2025-10-02" version="2.0.0.1" md5="986facb57949ac995639ff3187652ebf">
 			<package>https://github.com/lepidus/carinianaPreservation/releases/download/v2.0.0.1/carinianaPreservation.tar.gz</package>
 			<compatibility application="ojs2">
@@ -12120,6 +12863,16 @@ the registration of DOIs with mEDRA.</p>]]></description>
 			<description locale="pt_BR">Ajustes no envio de dados: preserva caracteres especiais no XML e envia a planilha no formato CSV.</description>
 			<description locale="es">Ajustes en el envío de datos: preserva caracteres especiales en el XML y envía la hoja de cálculo en formato CSV.</description>
 		</release>
+		<release date="2026-07-08" version="2.0.0.5" md5="7f2e380d4591664e2e53c9e234502518">
+			<package>https://github.com/lepidus/carinianaPreservation/releases/download/v2.0.0.5/carinianaPreservation.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>~3.4.0.0</version>
+			</compatibility>
+			<certification type="reviewed"/>
+			<description locale="en">Improves security by protecting sensitive actions, validating attachment types and the CC email address, and handling attachments and temporary files more securely.</description>
+			<description locale="pt_BR">Reforça a segurança de ações sensíveis, valida os tipos de anexo e o endereço de e-mail em cópia e melhora o tratamento de anexos e arquivos temporários.</description>
+			<description locale="es">Refuerza la seguridad de las acciones sensibles, valida los tipos de archivo adjunto y la dirección de correo en copia, y mejora el manejo de archivos adjuntos y temporales.</description>
+		</release>
 		<release date="2025-10-09" version="3.0.0.0" md5="bf602a1d0498998f17ce2c1dcbc3854e">
 			<package>https://github.com/lepidus/carinianaPreservation/releases/download/v3.0.0.0/carinianaPreservation.tar.gz</package>
 			<compatibility application="ojs2">
@@ -12139,6 +12892,16 @@ the registration of DOIs with mEDRA.</p>]]></description>
 			<description locale="en">Adjustments in data delivery: preserves special characters in the XML and sends the spreadsheet in CSV format.</description>
 			<description locale="pt_BR">Ajustes no envio de dados: preserva caracteres especiais no XML e envia a planilha no formato CSV.</description>
 			<description locale="es">Ajustes en el envío de datos: preserva caracteres especiales en el XML y envía la hoja de cálculo en formato CSV.</description>
+		</release>
+		<release date="2026-07-08" version="3.0.0.4" md5="62cddd2973958c1bcf77e3df743a1be7">
+			<package>https://github.com/lepidus/carinianaPreservation/releases/download/v3.0.0.4/carinianaPreservation.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>~3.5.0.0</version>
+			</compatibility>
+			<certification type="reviewed"/>
+			<description locale="en">Improves security by protecting sensitive actions, validating attachment types and the CC email address, and handling attachments and temporary files more securely.</description>
+			<description locale="pt_BR">Reforça a segurança de ações sensíveis, valida os tipos de anexo e o endereço de e-mail em cópia e melhora o tratamento de anexos e arquivos temporários.</description>
+			<description locale="es">Refuerza la seguridad de las acciones sensibles, valida los tipos de archivo adjunto y la dirección de correo en copia, y mejora el manejo de archivos adjuntos y temporales.</description>
 		</release>
 	</plugin>
 	<plugin category="blocks" product="navigation">
