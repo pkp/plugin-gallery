@@ -13725,6 +13725,7 @@ the registration of DOIs with mEDRA.</p>]]></description>
 			<package>https://github.com/SNatangelo/ojs-journal-quota/releases/download/v1.0.0.1/journalQuota-1.0.0.1.tar.gz</package>
 			<compatibility application="ojs2">
 				<version>3.5.0.6</version>
+				<version>3.5.0.7</version>
 			</compatibility>
 			<description locale="en_US">Initial release with per-journal disk usage tracking, configurable storage quotas, usage overviews, threshold alerts and restrictions on new submissions and file uploads when storage limits are reached.</description>
 			<description locale="it_IT">Versione iniziale con monitoraggio dello spazio per rivista, quote configurabili, riepiloghi dell'utilizzo, avvisi al raggiungimento delle soglie e blocco di nuovi invii e caricamenti quando vengono raggiunti i limiti di spazio.</description>
