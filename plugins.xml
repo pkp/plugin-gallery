@@ -13708,4 +13708,55 @@ the registration of DOIs with mEDRA.</p>]]></description>
 			<description locale="pt_BR">Relatório para os editores gerenciarem os avaliadores, em Estatísticas &gt; Relatórios: lista os avaliadores da revista e suas avaliações concluídas, permite editar avaliadores e exportar relatórios em CSV.</description>
 		</release>
 	</plugin>
+
+	<plugin category="generic" product="studioIntegration">
+		<name locale="en">Open Manuscript Studio Integration</name>
+		<name locale="en_US">Open Manuscript Studio Integration</name>
+		<name locale="hu">Open Manuscript Studio Integration</name>
+		<name locale="de">Open Manuscript Studio Integration</name>
+		<homepage>https://openmanuscript.org/studio/</homepage>
+		<summary locale="en">Open assigned manuscripts in Studio and return revisions, reviews and production files to OJS or OMP.</summary>
+		<summary locale="en_US">Open assigned manuscripts in Studio and return revisions, reviews and production files to OJS or OMP.</summary>
+		<summary locale="hu">A kiosztott kéziratok megnyitása a Stúdióban, a javítások, bírálatok és kiadványfájlok visszaküldése az OJS vagy az OMP rendszerébe.</summary>
+		<summary locale="de">Zugewiesene Manuskripte in Studio öffnen und Überarbeitungen, Gutachten und Produktionsdateien an OJS oder OMP zurücksenden.</summary>
+		<description locale="en">Authors, reviewers and editors can work in a configured Open Manuscript Studio service. The browser sends a signed launch link with user and workflow identifiers. Studio can access authorized files and metadata. OJS or OMP controls assignments, decisions and publication. OMP support is in preview.</description>
+		<description locale="en_US">Authors, reviewers and editors can work in a configured Open Manuscript Studio service. The browser sends a signed launch link with user and workflow identifiers. Studio can access authorized files and metadata. OJS or OMP controls assignments, decisions and publication. OMP support is in preview.</description>
+		<description locale="hu">A szerzők, bírálók és szerkesztők a beállított Open Manuscript Studio szolgáltatásban dolgozhatnak. A böngésző aláírt indítási hivatkozással továbbítja a felhasználó és a munkafolyamat azonosítóit. A Stúdió hozzáfér az engedélyezett fájlokhoz és metaadatokhoz. A feladatkiosztást, a döntéseket és a közzétételt az OJS vagy az OMP kezeli. Az OMP támogatása előzetes.</description>
+		<description locale="de">Autorinnen und Autoren, Gutachtende und Redaktionen können den konfigurierten Dienst Open Manuscript Studio verwenden. Der Browser übermittelt einen signierten Startlink mit Benutzer- und Vorgangskennungen. Studio kann auf freigegebene Dateien und Metadaten zugreifen. OJS oder OMP verwaltet Aufgaben, Entscheidungen und Veröffentlichung. Die Unterstützung für OMP ist vorläufig.</description>
+		<installation locale="en">Enable the generic plugin and enter the HTTPS URL of a trusted Studio server. For each journal or press, set the same installation ID and a unique random secret of at least 32 bytes on both servers. Review data sharing and retention before use.</installation>
+		<installation locale="en_US">Enable the generic plugin and enter the HTTPS URL of a trusted Studio server. For each journal or press, set the same installation ID and a unique random secret of at least 32 bytes on both servers. Review data sharing and retention before use.</installation>
+		<installation locale="hu">Engedélyezze az általános bővítményt, és adja meg a megbízható Stúdió-kiszolgáló HTTPS-címét. Folyóiratonként vagy kiadónként állítson be egyedi, legalább 32 bájtos véletlen kulcsot. A kulcs és a telepítési azonosító mindkét kiszolgálón egyezzen. Használat előtt ellenőrizze az adatátadás és az adatmegőrzés feltételeit.</installation>
+		<installation locale="de">Aktivieren Sie das generische Plugin und geben Sie die HTTPS-Adresse eines vertrauenswürdigen Studio-Servers ein. Verwenden Sie für jede Zeitschrift oder jeden Verlag einen eigenen zufälligen Schlüssel mit mindestens 32 Byte. Schlüssel und Installationskennung müssen auf beiden Servern übereinstimmen. Prüfen Sie vor der Nutzung die Datenübermittlung und die Aufbewahrung.</installation>
+		<maintainer>
+			<name>Open Manuscript Studio maintainers</name>
+			<institution>Open Manuscript Initiative</institution>
+			<email>contact@openmanuscript.org</email>
+		</maintainer>
+		<release date="2026-12-29" version="1.16.1.0" md5="11ccb2d928e7fef5ad40584cbc49569c">
+			<package>https://github.com/open-manuscript-initiative/omi-ojs-plugin/releases/download/v1.16.1/studioIntegration-ojs-3.5-v1.16.1.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>3.5.0.4</version>
+				<version>3.5.0.5</version>
+				<version>3.5.0.6</version>
+				<version>3.5.0.7</version>
+			</compatibility>
+			<description locale="en">OJS integration for journal articles and planned issues.</description>
+			<description locale="en_US">OJS integration for journal articles and planned issues.</description>
+			<description locale="hu">OJS-kapcsolat folyóiratcikkekhez és tervezett lapszámokhoz.</description>
+			<description locale="de">OJS-Anbindung für Zeitschriftenartikel und geplante Ausgaben.</description>
+		</release>
+		<release date="2026-12-29" version="1.9.1.0" md5="5b6d6985bbdb244213b19ca24598b404">
+			<package>https://github.com/open-manuscript-initiative/omi-omp-plugin/releases/download/v1.9.1/studioIntegration-omp-3.5-v1.9.1.tar.gz</package>
+			<compatibility application="omp">
+				<version>3.5.0.4</version>
+				<version>3.5.0.5</version>
+				<version>3.5.0.6</version>
+				<version>3.5.0.7</version>
+			</compatibility>
+			<description locale="en">OMP integration for monographs and chapters (preview).</description>
+			<description locale="en_US">OMP integration for monographs and chapters (preview).</description>
+			<description locale="hu">OMP-kapcsolat monográfiákhoz és könyvfejezetekhez (előzetes változat).</description>
+			<description locale="de">OMP-Anbindung für Monografien und Kapitel (Vorschau).</description>
+		</release>
+	</plugin>
 </plugins>
