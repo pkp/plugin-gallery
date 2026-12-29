@@ -13732,7 +13732,7 @@ the registration of DOIs with mEDRA.</p>]]></description>
 			<institution>Open Manuscript Initiative</institution>
 			<email>contact@openmanuscript.org</email>
 		</maintainer>
-		<release date="2026-12-29" version="1.16.1.0" md5="34884ae16f1f94486c4d5f0da2d2ee7d">
+		<release date="2026-12-29" version="1.16.1.0" md5="11ccb2d928e7fef5ad40584cbc49569c">
 			<package>https://github.com/open-manuscript-initiative/omi-ojs-plugin/releases/download/v1.16.1/studioIntegration-ojs-3.5-v1.16.1.tar.gz</package>
 			<compatibility application="ojs2">
 				<version>3.5.0.4</version>
