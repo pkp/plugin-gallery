@@ -13708,4 +13708,31 @@ the registration of DOIs with mEDRA.</p>]]></description>
 			<description locale="pt_BR">Relatório para os editores gerenciarem os avaliadores, em Estatísticas &gt; Relatórios: lista os avaliadores da revista e suas avaliações concluídas, permite editar avaliadores e exportar relatórios em CSV.</description>
 		</release>
 	</plugin>
+	<plugin category="generic" product="referenceChecker">
+		<name locale="en">Reference, Cross-Reference &amp; Integrity Checker</name>
+		<name locale="ar">فاحص المصادر والمراجع والإشارات العلمية</name>
+		<homepage>https://github.com/AliJalil/ojs-reference-checker</homepage>
+		<summary locale="en">Verifies references against 10 free academic databases, checks in-text &amp; footnote citations, audits table/figure/equation cross-references, and computes editorial integrity forensics.</summary>
+		<summary locale="ar">يتحقق من صحة المصادر عبر 10 قواعد بيانات أكاديمية مجانية، ويفحص الاستشهادات في المتن والحواشي، والإشارة إلى الجداول والأشكال والمعادلات، ومؤشرات النزاهة التحريرية.</summary>
+		<description locale="en"><![CDATA[<p>Free bilingual (Arabic/English) editorial verification &amp; manuscript auditing plugin for OJS 3.5 requiring no paid AI API keys. Supports Word (.docx/.doc/.rtf), PDF (with optional Tesseract OCR and GROBID), LaTeX (.tex), and BibTeX (.bib).</p><ul><li>Verifies references across 10+ open academic databases (Crossref, DOI.org, OpenAlex, DataCite, Europe PMC, DOAJ, Open Library, Google Books, DBLP, arXiv, OpenAIRE, Semantic Scholar) with field-level comparison, retraction/correction notices, and approval-gated suggestions.</li><li>Audits citation context relevance, scientific elements (tables, figures, equations, appendices), statistical reporting, research ethics &amp; reporting guidelines (PRISMA, CONSORT, STROBE, CARE, ARRIVE), image integrity, abstract-vs-manuscript consistency, structure, and internal text reuse.</li><li>Includes a multi-journal Editorial Policy Engine, extensible Auditor SDK, revision comparison, batch audit queue, editorial dashboard analytics, and an Author Feedback Assistant (never auto-sent).</li></ul>]]></description>
+		<maintainer>
+			<name>Ali Jalil</name>
+			<institution>Independent</institution>
+			<email>ali.abdulzahraa@gmail.com</email>
+		</maintainer>
+		<release date="2027-01-01" version="1.2.0.0" md5="0a416266ca10d3bf188846aa8eddf9ac">
+			<package>https://github.com/AliJalil/ojs-reference-checker/releases/download/v1.2.0.0/referenceChecker.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>3.5.0.0</version>
+				<version>3.5.0.1</version>
+				<version>3.5.0.2</version>
+				<version>3.5.0.3</version>
+				<version>3.5.0.4</version>
+				<version>3.5.0.5</version>
+				<version>3.5.0.6</version>
+				<version>3.5.0.7</version>
+			</compatibility>
+			<description locale="en">v1.2.0.0: Full OJS 3.5 editorial audit suite with 10+ academic databases, citation context intelligence, statistical/ethics/image/structure/abstract/text-reuse auditors, multi-journal policy engine, batch queue, revision tracking, author feedback assistant, and security hardening.</description>
+		</release>
+	</plugin>
 </plugins>
