@@ -13721,14 +13721,14 @@ the registration of DOIs with mEDRA.</p>]]></description>
 			<institution/>
 			<email>stefano@natangelo.dev</email>
 		</maintainer>
-		<release date="2026-12-11" version="1.0.1.0" md5="351a9499180946bda0adf8d7dd98c6e3">
-			<package>https://github.com/SNatangelo/ojs-mobile-dashboard/releases/download/v1.0.1.0/mobileDashboard-1.0.1.0.tar.gz</package>
+		<release date="2027-01-02" version="1.0.2.0" md5="6e8f1b788db56543ee8056ec295a1b80">
+			<package>https://github.com/SNatangelo/ojs-mobile-dashboard/releases/download/v1.0.2.0/mobileDashboard-1.0.2.0.tar.gz</package>
 			<compatibility application="ojs2">
 				<version>3.5.0.6</version>
 				<version>3.5.0.7</version>
 			</compatibility>
-			<description locale="en">Initial Gallery release for OJS 3.5.0-6 and 3.5.0-7; improved mobile list pagination, workflow side panels and Review Discussions layout.</description>
-			<description locale="en_US">Initial Gallery release for OJS 3.5.0-6 and 3.5.0-7; improved mobile list pagination, workflow side panels and Review Discussions layout.</description>
+			<description locale="en">Initial Gallery release for OJS 3.5.0-6 and 3.5.0-7; Order lists can be rearranged by touch, and action menus stay inside the screen.</description>
+			<description locale="en_US">Initial Gallery release for OJS 3.5.0-6 and 3.5.0-7; Order lists can be rearranged by touch, and action menus stay inside the screen.</description>
 		</release>
 	</plugin>
 </plugins>
